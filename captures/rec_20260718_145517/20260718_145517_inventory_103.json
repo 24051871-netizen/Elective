@@ -1,0 +1,880 @@
+{
+  "seq": 103,
+  "frame_path": [],
+  "reason": "periodic",
+  "when": "15:01:41",
+  "controls": [
+    {
+      "disabled": "",
+      "id": "MessageBar2ab867a",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "The iView has timed out. It is now displaying expired content from the cache. Click 'Reload' to retrieve updated content. You may need to wa"
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar2cb82884",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "iView has timed out; there is no cached content to display. Click Reload to retrieve updated content. You may need to wait for the cache to "
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar72e525ed",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Link11e6daf6",
+      "kind": "ct=LN",
+      "lsdata": "",
+      "tag": "A",
+      "text": "Help"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": "Help"
+    },
+    {
+      "disabled": "",
+      "id": "Link159d2e4d",
+      "kind": "ct=LN",
+      "lsdata": "",
+      "tag": "A",
+      "text": "Log off"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": "Log off"
+    },
+    {
+      "disabled": "",
+      "id": "Tray2cc3fc",
+      "kind": "ct=TY",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "IMPORTANT NOTICE"
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar7be96dc8",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlb_4166_htmlb_1227_1-r",
+      "kind": "ct=POMN",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Student Self Service for Group\u00a0\u00a0\u00a0Student Self Service for Group"
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar4cb4595",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=GL",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "K - Explore Selection for 5th Semester\t\n|\t\t\u00a0 \u00a0\tHistory\t\u00a0 \u00a0\tBack\t\u00a0 \u00a0\tForward"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=GL",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "|\t\t\u00a0 \u00a0\tHistory\t\u00a0 \u00a0\tBack\t\u00a0 \u00a0\tForward"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": "|"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlb_4164_0_1",
+      "kind": "ct=POTRG",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": "History"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": "History"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Image7976e12",
+      "kind": "ct=IMG",
+      "lsdata": "",
+      "tag": "IMG",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "HoverMenu3c6e89fc-r",
+      "kind": "ct=POMN",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Open in New Window\t\u00a0\n\u00a0\t\u00a0\tRefresh\t\u00a0\n\u00a0\t\u00a0\tPersonalize\t\u00a0\n\u00a0\t\u00a0\tDetails\t\u00a0\n\u00a0\t\u00a0\tAdd to Browser Favorites\t\u00a0\n\u00a0\t\u00a0\tAdd to Portal Favorites"
+    },
+    {
+      "disabled": "",
+      "id": "HoverMenu35735d6d-r",
+      "kind": "ct=POMN",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "K - Explore Selection for 5th Semester\t\u00a0\n\u00a0\t\u00a0\tK - Explore Selection for 5th Semester\t\u00a0\n\u00a0\t\u00a0\tK - Explore Selection for 5th Semester\t\u00a0\n\u00a0\t\u00a0\tK - E"
+    },
+    {
+      "disabled": "",
+      "id": "NavigationTarget_navForms",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "navurl://681053ceeb48f5d079daf68e2b7f6717"
+    },
+    {
+      "disabled": "",
+      "id": "RelativeNavBase",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "false"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "Default"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4165"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4165_htmlb_1226"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbevt_id",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbValueHelpFieldId",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "readyState",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "true"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:submit",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "/htmlb/jslib/"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "2;LogoffLink;2;0;HelpLink;1;0;2;@csh@.event.ButtonClickEvent;@0@;1;@csh@.Link;"
+    },
+    {
+      "disabled": "",
+      "id": "htmlb_4165_htmlb_1226_complete",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "true"
+    },
+    {
+      "disabled": "",
+      "id": "Tray2cc3fc_es",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "false"
+    },
+    {
+      "disabled": "",
+      "id": "Tray2cc3fc-menu",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Tray2cc3fc-exp",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4166"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4166_htmlb_1227"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbevt_id",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbValueHelpFieldId",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "readyState",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "false"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:submit",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "/htmlb/jslib/"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "1;TLNHoverMenu;1;0;0;1;@csh@.hovermenu.HoverMenu;"
+    },
+    {
+      "disabled": "",
+      "id": "htmlb_4166_htmlb_1227_complete",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4164"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4164_0"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbevt_id",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbValueHelpFieldId",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "readyState",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "false"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:submit",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "/htmlb/jslib/"
+    },
+    {
+      "disabled": "",
+      "id": "htmlb_4164_0_1-btn",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "1;history;1;0;0;1;@csh@.PopupTrigger;"
+    },
+    {
+      "disabled": "",
+      "id": "htmlb_4164_0_complete",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    }
+  ]
+}

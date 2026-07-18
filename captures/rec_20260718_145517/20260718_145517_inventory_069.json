@@ -1,0 +1,274 @@
+{
+  "seq": 69,
+  "frame_path": [
+    4
+  ],
+  "reason": "periodic",
+  "when": "14:59:45",
+  "controls": [
+    {
+      "disabled": "",
+      "id": "MessageBar6308cfbe",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "The iView has timed out. It is now displaying expired content from the cache. Click 'Reload' to retrieve updated content. You may need to wa"
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar10bc670f",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "iView has timed out; there is no cached content to display. Click Reload to retrieve updated content. You may need to wait for the cache to "
+    },
+    {
+      "disabled": "",
+      "id": "Traydcccc8e",
+      "kind": "ct=TY",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Detailed Navigation\n\t\u00a0\t\n\n\nOverview\nStudent Self Service\nOverview\nK - Explore Open Elective Selection\nK - Explore Selection for 5th Semester\n"
+    },
+    {
+      "disabled": "",
+      "id": "Tray2bae37f6",
+      "kind": "ct=TY",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Portal Favorites"
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar7d89e2cd",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "Loading"
+    },
+    {
+      "disabled": "",
+      "id": "Traydcccc8e_es",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "false"
+    },
+    {
+      "disabled": "",
+      "id": "Traydcccc8e-exp",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "DetailedNavigationTree:state",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Tray2bae37f6_es",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "true"
+    },
+    {
+      "disabled": "",
+      "id": "Tray2bae37f6-menu",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Tray2bae37f6-exp",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "007764252821"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "pcdshort:/Vj4ozPKOgd106ceXmYsMe76x7AA="
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "pcdshort:/FTqrgX1ri2Q/D6FoWGiY9VgqYR4="
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "500"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "EN"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "7.50.202510041630"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "1784366977169"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "null"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "https://kiitportal.kiituniversity.net:443/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/ur/ur_sf3.css?v=3d414cfcdc72f20c2151c3"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "ZKIIT_TEST@https://kiitportal.kiituniversity.net:443/com.sap.portal.theming.webdav.themeswebdavlistener/GUID3d414cfcdc72f20c2151c39ec6fda3a4"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "10.30.7.400034.0"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "PLAIN"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "X"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "Edge"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "enabled"
+    },
+    {
+      "disabled": "",
+      "id": "applicationHelpIDs",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "isByD",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "currNavTarget",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "ClientWindowID",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    }
+  ]
+}

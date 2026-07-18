@@ -1,0 +1,531 @@
+{
+  "seq": 73,
+  "frame_path": [
+    4,
+    4
+  ],
+  "reason": "periodic",
+  "when": "14:59:57",
+  "controls": [
+    {
+      "disabled": "",
+      "id": "sapwd_main_window_root_",
+      "kind": "ct=PAGE",
+      "lsdata": "{\"1\":\"sap.client.SsrClient.form\",\"2\":\"AUTO\",\"3\":\"sapwd_main_window_root__HOTKEYS\",\"8\":\"NONE\",\"11\":false,\"16\":\"lsScope--s\",\"21\":\"SYNC\",\"26\":\"abnormalEnd\"}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_main_window",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_loadingPlaceholder_",
+      "kind": "ct=LP",
+      "lsdata": "{\"0\":\"_loadingPlaceholder_\"}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_pageContentAsso_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_main_window_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "ALL_POPUPS",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL1_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL1_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL2_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL2_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL3_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL3_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL4_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL4_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL5_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL5_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL6_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL6_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL7_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL7_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL8_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL8_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL9_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL9_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL10_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL10_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_pageContentViewAssoc_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_pageContentFormAssoc_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_popup_url_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"ZWDA_HRIQ_ELECTIVE_1ST_YR?sap-language=EN&sap-accessibility=&sap-accessibility-std=&sap-cssurl=https%3a%2f%2fkiitportal.kiituniversity.net%3a443%2fcom.sap.portal.design.urdesigndata%2fthemes%2fportal%2fZKIIT_TEST%2",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_main_window_id_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"sapwd_main_window\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_environment_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"2\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_external_session_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"X\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sap.client.SsrClient.form",
+      "kind": "ct=FOR",
+      "lsdata": "{\"1\":\"DELTA\"}",
+      "tag": "FORM",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sap-charset",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"utf-8\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sap-wd-secure-id",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"628BBD12F0BFDB0B07C6B68DD8C7E1CC\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "fesrAppName",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"ZWDA_HRIQ_ELECTIVE_1ST_YR\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "fesrUseBeacon",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"true\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_page_client_inspector",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD01",
+      "kind": "ct=CI",
+      "lsdata": "{\"0\":\"WHEN_CHANGED\",\"1\":\"\",\"2\":\"\",\"3\":\"\",\"4\":\"\",\"5\":\"\",\"6\":\"ZKIIT_TEST\",\"7\":\"ZKIIT_TEST\",\"9\":\"27px\",\"10\":\"1.69em\",\"14\":\"[\\\"SAPGUI-icons\\\",\\\"SAPWeb-icons\\\"]\",\"23\":\"\",\"24\":\"\",\"25\":\"\",\"34\":\"\",\"35\":\"TRUE\",\"38\":\"\",\"39\":\"\",\"40",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD02",
+      "kind": "ct=CI",
+      "lsdata": "{\"0\":\"WHEN_CHANGED\",\"8\":\"lsCondensed\",\"9\":\"27px\",\"35\":\"TRUE\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD03",
+      "kind": "ct=CI",
+      "lsdata": "{\"0\":\"WHEN_CHANGED\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "ur-loading",
+      "kind": "ct=LA",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": "Cancel"
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_loading_footer",
+      "kind": "ct=T",
+      "lsdata": "{\"0\":\"sapwd_loading_footer\"}",
+      "tag": "DIV",
+      "text": "Cancel"
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_loading_footer_btn_cancel",
+      "kind": "ct=B",
+      "lsdata": "{\"0\":\"Cancel\"}",
+      "tag": "DIV",
+      "text": "Cancel"
+    },
+    {
+      "disabled": "",
+      "id": "IHUB",
+      "kind": "ct=IHUB",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_EVENTING",
+      "kind": "ct=IHUBEVENTING",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_NAVIGATION",
+      "kind": "ct=IHUBNAVIGATION",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUBPOM",
+      "kind": "ct=IHUBPOSTMESSAGE",
+      "lsdata": "{\"0\":\"POMS\",\"3\":\"\",\"4\":\"POMST\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "PMSD",
+      "kind": "ct=PMSDIRTY",
+      "lsdata": "{\"0\":\"\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "PMSTC",
+      "kind": "ct=PMSTHEMECHANGE",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "PMS_WA",
+      "kind": "ct=PMSWEBASSIST",
+      "lsdata": "{\"0\":\"WDA\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "POMST",
+      "kind": "ct=PMST",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "POMS",
+      "kind": "ct=PMSS",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_WORKPROTECT",
+      "kind": "ct=IHUBWORKPROTECT",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_WEBSOCKETPCP",
+      "kind": "ct=IHUBWEBSOCKET",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "UCF_System",
+      "kind": "ct=SY",
+      "lsdata": "{\"2\":1,\"6\":\"/sap/public/bc/ur/nw7\",\"7\":false,\"9\":true,\"11\":\"73E505D08E91\",\"12\":\"WEBKIT\",\"13\":537.36,\"14\":\"ZKIIT_TEST\",\"15\":\"standards\",\"16\":\"https://kiitportal.kiituniversity.net:443/com.sap.portal.theming.webdav.themesw",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapur-aria",
+      "kind": "ct=AS",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "EmphasizedPrevious ActionNext ActionPositive ActionNegative ActionTo open the menu, press F4.Press Enter to trigger an action and Arrow Down"
+    },
+    {
+      "disabled": "",
+      "id": "_popup_url_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "ZWDA_HRIQ_ELECTIVE_1ST_YR?sap-language=EN&sap-accessibility=&sap-accessibility-std=&sap-cssurl=https%3a%2f%2fkiitportal.kiituniversity.net%3"
+    },
+    {
+      "disabled": "",
+      "id": "_main_window_id_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "sapwd_main_window"
+    },
+    {
+      "disabled": "",
+      "id": "_environment_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "2"
+    },
+    {
+      "disabled": "",
+      "id": "_external_session_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "X"
+    },
+    {
+      "disabled": "",
+      "id": "sap-charset",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "utf-8"
+    },
+    {
+      "disabled": "",
+      "id": "sap-wd-secure-id",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "628BBD12F0BFDB0B07C6B68DD8C7E1CC"
+    },
+    {
+      "disabled": "",
+      "id": "fesrAppName",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "ZWDA_HRIQ_ELECTIVE_1ST_YR"
+    },
+    {
+      "disabled": "",
+      "id": "fesrUseBeacon",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "true"
+    }
+  ]
+}

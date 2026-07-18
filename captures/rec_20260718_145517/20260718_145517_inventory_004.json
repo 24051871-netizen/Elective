@@ -1,0 +1,394 @@
+{
+  "seq": 4,
+  "frame_path": [
+    4
+  ],
+  "reason": "periodic",
+  "when": "14:55:54",
+  "controls": [
+    {
+      "disabled": "",
+      "id": "MessageBar585d4a47",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "The iView has timed out. It is now displaying expired content from the cache. Click 'Reload' to retrieve updated content. You may need to wa"
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar19403149",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "iView has timed out; there is no cached content to display. Click Reload to retrieve updated content. You may need to wait for the cache to "
+    },
+    {
+      "disabled": "",
+      "id": "Tray272d132e",
+      "kind": "ct=TY",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Detailed Navigation\n\t\u00a0\t\n\n\nOverview\nStudent Self Service"
+    },
+    {
+      "disabled": "",
+      "id": "Tray75fe597b",
+      "kind": "ct=TY",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Portal Favorites"
+    },
+    {
+      "disabled": "",
+      "id": "MessageBaref9e4a9",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=GL",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Student Self Service"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=GL",
+      "lsdata": "",
+      "tag": "TABLE",
+      "text": "Student Self Service"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=IMG",
+      "lsdata": "",
+      "tag": "IMG",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Linka868aad",
+      "kind": "ct=LN",
+      "lsdata": "",
+      "tag": "A",
+      "text": "Student Self Service"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": "Student Self Service"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=TV",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "MessageBar5f118129",
+      "kind": "ct=MB",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "Loading"
+    },
+    {
+      "disabled": "",
+      "id": "Tray272d132e_es",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "false"
+    },
+    {
+      "disabled": "",
+      "id": "Tray272d132e-exp",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "DetailedNavigationTree:state",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Tray75fe597b_es",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "true"
+    },
+    {
+      "disabled": "",
+      "id": "Tray75fe597b-menu",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "Tray75fe597b-exp",
+      "kind": "native:button:button",
+      "lsdata": "",
+      "tag": "BUTTON",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4177"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "htmlb_4177_0"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbevt_id",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "htmlbValueHelpFieldId",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "readyState",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "true"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:submit",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "/htmlb/jslib/"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "1;ROLES%3a%//portal_content/kiit.ac.in.every_user/kiit.ac.in.SLCM/BATCH_(Addition_of_Extra_link)/6th_Sem_-_Faculty_Selec"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "tion_(2022_Batch)_(17-11-2025)/6th_SEM_SCSE/Student_Self_Service_for_Group_1_2_0/Student_Self_Service_2/kiit.ac.in.Stude"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "nt_Self_Service;1;0;2;@csh@.event.ButtonClickEvent;@0@;1;@csh@.Link;"
+    },
+    {
+      "disabled": "",
+      "id": "htmlb_4177_0_complete",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "applicationHelpIDs",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "isByD",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "currNavTarget",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "ClientWindowID",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    }
+  ]
+}

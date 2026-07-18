@@ -1,0 +1,1360 @@
+<div id="urFrames"><iframe id="sapPopupMainId_X0" name="sapPopupMainId_X0" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/emptyhover.html" style="visibility:hidden;z-index:1001;display:block;position:absolute;top:-5000;width:0;height:0" frameborder="0" border="no" scrolling="no" tabindex="-1" cd_frame_id_="d812a210a7ee35f8f96bfe190c8e9c49"></iframe><iframe id="sapPopupMainId_X1" name="sapPopupMainId_X1" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/emptyhover.html" style="visibility:hidden;z-index:1001;display:block;position:absolute;top:-5000;width:0;height:0" frameborder="0" border="no" scrolling="no" tabindex="-1" cd_frame_id_="ab7edb8520716098f6e906e2d69b5ae0"></iframe></div><script src="/htmlb/jslib/languages/urMessageBundle_en.js"></script><link rel="STYLESHEET" href="/com.sap.portal.theming.webdav.themeswebdavlistener/Portal/prtl/ZKIIT_TEST/sf3.css?rid=3fb916e69d418f9a0f5b2b9ec6f5b6e8&amp;v=3d414cfcdc72f20c2151c39ec6fda3a4" type="text/css"><script src="/com.sap.portal.navigation.toplevel/scripts/toplevelnavigation.js?rid=d5dfbb85e69b6b7226787f9ec6f58da3"></script><script src="/com.sap.portal.navigation.pagetoolbar/scripts/pageToolbar.js?rid=013669cd38763734b4c5a79ec6ebf28c"></script>
+<!-- EPCF: Component com.sap.portal.navigation.portallauncher.default, akjlnfgnnbdmcmbkoihhgpjpheilnekm -->
+<script>var helpCenterIviewID = "pcd:portal_content/every_user/general/com.sap.portal.helpCenteriView"; </script><script type="text/javascript"> /* <![CDATA[ */frameworkSupport.initChildHtmlPath({childHtmlPath:'/com.sap.portal.navigation.helperservice/html/child.html'});/* ]]> */ </script>
+<script type="text/javascript">
+
+var disableWorkProtectCheck = false;
+
+function popupUnsavedDataBeforeUnload(evt)
+{
+	if(self.pageTitleBar && pageTitleBar.backForwardLink){
+		pageTitleBar.backForwardLink=false;
+	} else {
+		evt=evt||window.event;
+		if(EPCM.getGlobalDirty()&&!disableWorkProtectCheck){
+			if(EPCM.getUAType()==EPCM.MSIE){
+				evt.returnValue='You have unsaved data';
+			} else {
+				evt.preventDefault();
+				evt.stopPropagation();
+				return 'You have unsaved data';
+			}
+		}
+	}
+}
+try {
+	if(EPCM.getUAType()==EPCM.MSIE||EPCM.getUAType()==EPCM.MOZILLA||EPCM.getUAType()==EPCM.SAFARI){
+		if (window==EPCM.getSAPTop()){
+			if (window.attachEvent) {                       
+	   			window.attachEvent("onbeforeunload", popupUnsavedDataBeforeUnload);                 
+	 		}                                                                     
+	 		else if (window.addEventListener) {                                   
+	   			window.addEventListener("beforeunload", popupUnsavedDataBeforeUnload, false);      
+	 		}                                                                     
+       	}   
+     }
+} catch(ex){} 
+</script><script type="text/javascript"> /* <![CDATA[ */frameworkSupport.init({anonymous:false,phase:'framework',navigationMechanism:'null',usedConnectors:'',portal_mode:'full_portal'});/* ]]> */ </script><script type="text/javascript"> /* <![CDATA[ */frameworkSupport.init2({contentAreaURL:'/irj/servlet/prt/portal/prteventname/Navigate/prtroot/pcd!3aportal_content!2fevery_user!2fgeneral!2fdefaultDesktop!2fframeworkPages!2fframeworkpage!2fcom.sap.portal.innerpage!2fcom.sap.portal.contentarea',portalURL:'https://kiitportal.kiituniversity.net:443/irj/portal',innerPage:'pcd:portal_content/every_user/general/defaultDesktop/frameworkPages/frameworkpage/com.sap.portal.innerpage',innerPageFrameURL:'/irj/servlet/prt/portal/prteventname/Navigate/prtroot/pcd!3aportal_content!2fevery_user!2fgeneral!2fdefaultDesktop!2fframeworkPages!2fframeworkpage!2fcom.sap.portal.innerpage',tlnComp:'/com.sap.portal.navigation.toplevel',serverPath:'https://kiitportal.kiituniversity.net:443',transferedAttr:'obn.resolvedTarget;obn.ResolvingScope;modeling.previewTarget'});/* ]]> */ </script>
+
+
+
+
+
+
+
+
+
+
+	
+
+<span id="divChangeContent" style="position:absolute;height:0;width:0;top:-5000;left:-5000">
+	<form action="/irj/servlet/prt/portal/prteventname/Navigate/prtroot/pcd!3aportal_content!2fevery_user!2fgeneral!2fdefaultDesktop!2fframeworkPages!2fframeworkpage!2fcom.sap.portal.innerpage?InitialNodeFirstLevel=true&amp;sapDocumentRenderingMode=Edge&amp;windowId=WID1784366751382&amp;NavMode=0" method="post" id="frmChangeContent" name="frmChangeContent" target="Desktop Inner Page    ">
+		<input type="hidden" id="NavigationTarget_navForms" name="NavigationTarget" value="navurl://41d1732356343c53bc8cf9e8f4e2bf9e">
+		<input type="hidden" id="RelativeNavBase" name="RelativeNavBase" value="">
+	</form>
+	<form action="/irj/servlet/prt/portal/prtroot/com.sap.portal.navigation.objbased.ObjBasedNavigation" id="obnNavForm" method="post" target="obnNavIFrame">
+		<input type="hidden" name="systemAlias">
+		<input type="hidden" name="businessObjName">
+		<input type="hidden" name="objValue">
+		<input type="hidden" name="operation">
+		<input type="hidden" name="usePost" value="false">
+		<input type="hidden" name="source">
+		<input type="hidden" name="resolvingMode" value="Default">
+	</form>
+</span>
+<iframe src="/com.sap.portal.pagebuilder/html/EmptyDocument.html" style="position:absolute;height:0;visibility:hidden" name="obnNavIFrame" id="obnNavIFrame" title="Wrapper Frame" cd_frame_id_="ad0db8c643cf9a02726fb080d95971a1"></iframe>
+<script type="text/javascript"> /* <![CDATA[ */var disablePersonalize=true;/* ]]> */ </script><script type="text/javascript"> /* <![CDATA[ */EPCM.getSAPTop().LSAPI.getSessionPlugin()._private.init('https://kiit.ac.in','false','/irj/servlet/prt/portal/prtroot/com.sap.portal.navigation.masthead.LogOutComponent');EPCM.getSAPTop().LSAPI.getSessionPlugin()._private.setLogoffDelayTimer('0');/* ]]> */ </script><script>
+var caEngine = new CAManager('/irj/servlet/prt/portal/prtroot/com.sap.portal.httpconnectivity.httpauthentication.Engine','dialogHeight:10;dialogWidth:20;center:1;help:0;status:0');
+caEngine.registerCAEvent('com.sap.portal.httpconnectivity.httpauthentication','Teach',caEngine,'eventCallBack');
+</script>
+
+<!-- EPCF: Component com.sap.portal.pagebuilder.pageBuilder, iaabdbefljlkdkdbocholljpheilnekn -->
+
+<script type="text/javascript">var emptyDocumentUrl = "/com.sap.portal.pagebuilder/html/EmptyDocument.html";</script>
+
+<!-- EPCF: Component com.sap.portal.layouts.framework.framework, pcjefbafgfmmkeoghnfngnjpheilnela -->
+
+
+
+
+
+
+
+
+<script type="text/javascript">if(self.EPCM){EPCM.relaxDocumentDomain();}else{var d=document.domain; if (d.search(/^\d+\.\d+\.\d+\.\d+$/)>=0) {} else { var l=d.indexOf("."); if (l>=0) {d=d.substr(l+1)} } if (document.domain != d) {document.domain = d;}}
+pageSupport.pageHelperUrl = '/irj/servlet/prt/portal/prtroot/com.sap.portal.pagebuilder.PageHelper';
+pageSupport.proxyModesUrl = '/irj/servlet/prt/portal/prtroot/com.sap.portal.pagebuilder.IviewModeProxy';
+pageSupport.addPageId('pcd:portal_content/every_user/general/defaultDesktop/frameworkPages/frameworkpage','0','local');
+pageSupport._addIvuPageId("pcd\x3aportal_content\x2fevery_user\x2fgeneral\x2fdefaultDesktop\x2fframeworkPages\x2fframeworkpage\x2fcom.sap.portal.masthead","page0ivu0");
+pageSupport._addIViewBank("page0ivu0",new iviewBank("","",pageSupport.EMBEDDED,1,"0","","GET","false"));
+pageSupport._addIvuPageId("pcd\x3aportal_content\x2fevery_user\x2fgeneral\x2fdefaultDesktop\x2fframeworkPages\x2fframeworkpage\x2fIMPORTANT_NOTICE_FOR_USERS","page0ivu1");
+pageSupport._addIViewBank("page0ivu1",new iviewBank("","",pageSupport.URL,1,"0","","GET","false"));
+pageSupport._addIvuPageId("pcd\x3aportal_content\x2fevery_user\x2fgeneral\x2fdefaultDesktop\x2fframeworkPages\x2fframeworkpage\x2fcom.sap.portal.topLevelNavigationiView","page0ivu2");
+pageSupport._addIViewBank("page0ivu2",new iviewBank("","",pageSupport.EMBEDDED,1,"0","","GET","false"));
+pageSupport._addIvuPageId("pcd\x3aportal_content\x2fevery_user\x2fgeneral\x2fdefaultDesktop\x2fframeworkPages\x2fframeworkpage\x2fcom.sap.portal.pageToolbar","page0ivu3");
+pageSupport._addIViewBank("page0ivu3",new iviewBank("","",pageSupport.EMBEDDED,1,"0","","GET","false"));
+pageSupport._addIvuPageId("pcd\x3aportal_content\x2fevery_user\x2fgeneral\x2fdefaultDesktop\x2fframeworkPages\x2fframeworkpage\x2fcom.sap.portal.innerpage","page0ivu4");
+pageSupport._addIViewBank("page0ivu4",new iviewBank("","",pageSupport.URL,1,"0","","GET","false"));
+pageSupport._addIvuPageId("pcd\x3aportal_content\x2fevery_user\x2fgeneral\x2fdefaultDesktop\x2fframeworkPages\x2fframeworkpage\x2fcom.sap.portal.BrowserDocumentMode","page0ivu5");
+pageSupport._addIViewBank("page0ivu5",new iviewBank("","",pageSupport.EMBEDDED,1,"0","","GET","false"));
+</script>
+<span style="display:none"><script defer="" language="JavaScript">ur_system.is508=false;ur_language="en";;</script><script defer="">sapUrMapi_init();</script><table cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td>
+<span style="display:none" tabindex="-1">
+<span id="pageMsgTimeoutCacheContent"><div tabindex="0" ti="0" tt="The iView has timed out. It is now displaying expired content from the cache. Click 'Reload' to retrieve updated content. You may need to wait for the cache to retrieve the content from the source. Reload " title="The iView has timed out. It is now displaying expired content from the cache. Click 'Reload' to retrieve updated content. You may need to wait for the cache to retrieve the content from the source. Reload " t="The iView has timed out. It is now displaying expired content from the cache. Click 'Reload' to retrieve updated content. You may need to wait for the cache to retrieve the content from the source. Reload " st="a" class="urMsgBarStdBtm" id="MessageBar2ab867a" ct="MB"><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td class="urTxtStd" valign="top"><img height="14px" width="14px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif" id="MessageBar2ab867a-img" class="urMsgBarImgOk"></td><td class="urTxtStd"><span id="MessageBar2ab867a-txt">The iView has timed out. It is now displaying expired content from the cache. Click 'Reload' to retrieve updated content. You may need to wait for the cache to retrieve the content from the source.<a href="" onclick="pageSupport.ivuReload(IVU_ID_PLACE_HOLDER);return false;">Reload</a></span></td></tr></tbody></table></div></span>
+
+<span id="pageMsgTimeoutNoCacheContent"><div tabindex="0" ti="0" tt="iView has timed out; there is no cached content to display. Click Reload to retrieve updated content. You may need to wait for the cache to retrieve the content from the source.  Reload " title="iView has timed out; there is no cached content to display. Click Reload to retrieve updated content. You may need to wait for the cache to retrieve the content from the source.  Reload " t="iView has timed out; there is no cached content to display. Click Reload to retrieve updated content. You may need to wait for the cache to retrieve the content from the source.  Reload " st="b" class="urMsgBarErrBtm" id="MessageBar2cb82884" ct="MB"><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td class="urTxtStd" valign="top"><img height="14px" width="14px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif" id="MessageBar2cb82884-img" class="urMsgBarImgError"></td><td class="urTxtStd"><span id="MessageBar2cb82884-txt">iView has timed out; there is no cached content to display. Click Reload to retrieve updated content. You may need to wait for the cache to retrieve the content from the source. <a href="" onclick="pageSupport.ivuReload(IVU_ID_PLACE_HOLDER);return false;">Reload</a></span></td></tr></tbody></table></div></span>
+</span>
+</td></tr></tbody></table></span>
+
+    <script>
+        document.body.style.margin=0;
+        document.body.scroll = "no";
+       
+       
+    </script>
+ 
+
+    
+<script type="text/javascript">pageSupport._setHtmlbIds("page0ivu1","Tray2cc3fc","HoverMenu3a2429f9");</script>
+<script defer="" language="JavaScript">ur_system.is508=false;ur_language="en";;</script><script defer="">sapUrMapi_init();</script><table cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td><table style="width:100%" cellspacing="0" cellpadding="0" class="prtlHeaderCon"><tbody><tr><td>
+<!-- EPCF: Component com.sap.portal.navigation.masthead.default, fhhlaplbjffdedjnomloijjpheilnekn -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+LSAPI.getSessionPlugin()._private.setLogoffDelayTimer('0');
+function openLogoffMsg()
+{
+
+    if (EPCM.getUAType() == EPCM.MSIE)
+    {
+    	if(EPCM.getGlobalDirty())
+    	{
+    		 // unsaved data on the page, display modified dialog
+	        var val = window.showModalDialog('/irj/servlet/prt/portal/prtroot/com.sap.portal.navigation.masthead.logoffConfirmMsg?UnsavedData=true', '', 'dialogHeight: 170px; dialogWidth: 350px; edge: Raised; center: Yes; help: No; resizable: No; status: No');
+    	    if (val == 'logoff')
+        	{
+    	       	//TODO to check if it can be done in the logoff api
+        	//	disableWorkProtectCheck = true;
+        		
+        		 
+	        	performLogOff();
+    	    }
+		}
+		else //no unsaved data
+		{
+			// data saved, nothing get lost on the page, display normal dialog
+           var val = window.showModalDialog('/irj/servlet/prt/portal/prtroot/com.sap.portal.navigation.masthead.logoffConfirmMsg', '', 'dialogHeight: 170px; dialogWidth: 350px; edge: Raised; center: Yes; help: No; resizable: No; status: No');
+           if (val == 'logoff')
+            performLogOff();
+        }		
+    }
+    else
+    {
+		//In firefox and safary browsers we don't have showModalDialog method so we have to calculate the location 
+		//of the logoff window to be in the middle of its' parent window.
+		var windowFeatures = calcWindowFeatures('170', '350');		
+    	if(EPCM.getGlobalDirty())
+    	{
+		   window.open('/irj/servlet/prt/portal/prtroot/com.sap.portal.navigation.masthead.logoffConfirmMsg?UnsavedData=true',  'LOG_OFF_WINDOW', windowFeatures);
+		   	
+        }
+        else
+        {
+ 		   window.open('/irj/servlet/prt/portal/prtroot/com.sap.portal.navigation.masthead.logoffConfirmMsg', 'LOG_OFF_WINDOW', windowFeatures);
+		   	
+        }
+    }
+
+}
+
+function performLogOff(){
+	LSAPI.getSessionPlugin().logoff();
+}
+
+function logIn()
+{
+    location.replace("https://kiitportal.kiituniversity.net:443/irj/portal/login");
+}
+
+function runPersonalizePage()
+{
+    EPCM.raiseEvent("urn:com.sapportals:navigation", "PersonalizePage", "");
+}
+
+function runPersonalizePortal()
+{
+
+    EPCM.raiseEvent("urn:com.sapportals:navigation", "PersonalizePortal", "");
+
+}
+
+function onPersonalizePortalDisable()
+{
+  
+	var linkElem = document.getElementById("personalizePortal");
+	var linkSepElem = document.getElementById("personalizePortalSep");
+	linkElem.style.display = "none";
+	linkSepElem.style.display = "none";
+  
+	
+}
+
+EPCM.subscribeEvent("urn:com.sapportals:navigation", "PersonalizePortalDisable", onPersonalizePortalDisable);
+
+function openNewPortalWindow()
+{
+	
+		var historyEntry = null;
+		var target = null;
+		var params = null;
+		var	mode = 2;
+		var	winfeatures = null;
+		var	winname = null;
+		var	history = null;
+		var	targetTitle = null;
+		var	context   = null;
+		var	postBody = null;
+		
+		if (typeof(gHistoryFrameworkObj) !='undefined' && gHistoryFrameworkObj && gHistoryFrameworkObj.GetActiveTrackingEntryValue) 
+		{
+			historyEntry = gHistoryFrameworkObj.GetActiveTrackingEntryValue();
+			
+			target = historyEntry.URL;
+			params = historyEntry.params;
+			targetTitle = historyEntry.title;
+			context   = historyEntry.context;
+			postBody = historyEntry.postBody;
+			
+			if(params) {
+				target = target + '?' + params;
+			}		
+			
+			EPCM.doNavigate(target, mode, winfeatures, winname, history , targetTitle, context , postBody);
+		}
+	
+}
+
+function openHelp()
+{
+
+    window.open('http://help.sap.com/netweaver', 'HELP_WINODW');
+
+}
+function openHelpComponent()
+{
+	JSUtils.waitForObject("LSAPI", function() { 
+		top.LSAPI.getHelpCenterPlugin().openHelpCenter(); 
+	});
+}
+
+function backTarget()
+{
+    document.forms["backTargetForm"].submit()
+}
+
+function setFocusOnHeader() {
+	var melcomeMessage = document.getElementById("welcome_message");
+	var headerNotch    = document.getElementById("header_notch");
+	if(EPCM.getUAType()==EPCM.MOZILLA) {
+	   // No focus
+	} else {
+		if(melcomeMessage!=null && melcomeMessage.currentStyle.display!="none") {
+			melcomeMessage.focus();
+		} else if(headerNotch!=null && headerNotch.currentStyle.display!="none") {
+			headerNotch.focus();
+		}
+	}
+}
+
+		
+
+
+
+var personalizeOptionMenu = {
+};
+
+function createMenuItem(id, text, action){
+  var item = mf_PopupMenu_createItem(id);
+  item.Text = text;
+  item.Enabled = true;
+  item.CanCheck = false;
+  item.Checked = false;
+  item.HasIcon = false;
+  item.HasSeparator = false;
+  item.HasEllipsis = false;
+  item.HasSubMenu = false;
+  // HACK: uses sapPopupStore to hide the menu
+  var fixedAction = "parent.sapPopupStore[0].onblur(); " + action;
+  item.POPUPMENUITEMSELECT =  fixedAction;
+  return item;
+}
+
+function findMenuItemById(menu, itemId) {
+		var currItem;
+		for (var i=0; i < menu.items.length; i++) {
+			currItem = mf_PopupMenu_getItemByIdx(menu, i);
+			if (currItem.Id == itemId) { 
+				return currItem;
+			}
+		}
+		return null;
+}
+
+//This method calculates the new window location to be in the middle of the parent window
+//according to the location of the parent window on the screen.
+function calcWindowFeatures(height, width) {
+  var winFeatures = "height=" + height + ",innerHeight=" + height;
+  winFeatures += ",width=" + width + ",innerWidth=" + width;
+  if (window) {
+  
+    //Get the parent location: (X,Y) relative to the screen
+	var parentWinY = window.screenY;
+    var parentWinX = window.screenX;
+
+	//Get the parent height and width
+	var parentWinH = window.outerHeight;
+    var parentWinW = window.outerWidth;
+
+	//Calculate the new window location to be in the middle of the parent window
+	//according to the location of the parent window on the screen
+    var newWinY = parentWinY + parentWinH / 2 - height / 2;
+    var newWinX = parentWinX + parentWinW / 2 - width / 2;
+
+    winFeatures += ",left=" + newWinX + ",screenX=" + newWinX;
+    winFeatures += ",top=" + newWinY + ",screenY=" + newWinY;
+  }
+  return winFeatures;
+}
+
+</script>
+
+
+
+ <script defer="" language="JavaScript">ur_system.is508=false;ur_language="en";;</script><script defer="">sapUrMapi_init();</script><table cellspacing="0" cellpadding="0" width="100%" height=""><tbody><tr><td>
+ 	<script language="JavaScript">htmlb_formid = 'htmlb_4165_htmlb_1226';var htmlb_messageBarId = 'MessageBar72e525ed';</script><div class="urMsgBarStd" id="MessageBar72e525ed" ct="MB" style="display:none;"><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td class="urTxtStd" valign="top"><img height="14px" width="14px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif" id="MessageBar72e525ed-img" class="urMsgBarImg"></td><td class="urTxtStd"><span id="MessageBar72e525ed-txt"></span></td></tr></tbody></table></div><form style="margin:0px 0px 0px 0px;" name="htmlb_4165_htmlb_1226" id="htmlb_4165_htmlb_1226" method="POST" action="/irj/servlet/prt/portal/prttarget/pcd!253aportal_content!252fevery_user!252fgeneral!252fdefaultDesktop!252fframeworkPages!252fframeworkpage.com!252esap!252eportal!252emasthead/prteventname/HtmlbEvent/prtroot/com.sap.portal.navigation.portallauncher.default" onsubmit="return htmlbCheckSubmit('htmlb_4165_htmlb_1226');"><style type="text/css">    #BusyDiv{position: absolute;height: 99%;width: 99%;margin: 0px;padding: 0px;border-width: 0px;background-image: url(/htmlb/mimes/common/1x1.gif);background-repeat: repeat;overflow: hidden;cursor: wait;text-align: center;z-index: 999;}#BusyDiv div{width: 100%;height: 100%;background-image: url(/htmlb/mimes/common/loading/loading_ani.gif);background-position: center;background-repeat: no-repeat;margin-left: auto;padding: 0px;border-width: 0px;font-weight: bold;}</style><input type="hidden" name="htmlbevt_ty"><input type="hidden" name="htmlbdoc_id" value="htmlb_4165"><input type="hidden" name="htmlbevt_frm" value="htmlb_4165_htmlb_1226"><input type="hidden" name="htmlbevt_oid"><input type="hidden" name="htmlbevt_id" id="htmlbevt_id"><input type="hidden" name="htmlbevt_cnt"><input type="hidden" name="htmlbevt_par1"><input type="hidden" name="htmlbevt_par2"><input type="hidden" name="htmlbevt_par3"><input type="hidden" name="htmlbevt_par4"><input type="hidden" name="htmlbevt_par5"><input type="hidden" name="htmlbevt_par6"><input type="hidden" name="htmlbevt_par7"><input type="hidden" name="htmlbevt_par8"><input type="hidden" name="htmlbevt_par9"><input type="hidden" name="xsrfid" value="GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk"><input type="hidden" name="htmlbScrollX"><input type="hidden" name="htmlbScrollY"><input type="hidden" name="htmlbValueHelpFieldId" id="htmlbValueHelpFieldId" value=""><input type="hidden" id="readyState" value="true"><input type="submit" name="htmlb_submit" style="display:none;"><input type="hidden" name="htmlbJavaScriptPath" value="/htmlb/jslib/"> 
+  <!--<a href="#" tabindex=0 title= "Beginning of Page" accesskey="m">
+  <img src="/com.sap.portal.theming.webdav.themeswebdavlistener/prtl/../common/1x1.gif" border="0" style="display:none">
+  </a>-->
+	  
+	 	 <table width="100%" border="0" border-collapse="collapse" ti="0" tabindex="0" onkeydown="nav_skip('myTable',event)" class="prtlHdrWhl  prtlFocus" id="myTable">
+	 
+ 		<tbody>
+			<tr>
+	    		<td class="prtlHeaderNotch" id="header_notch" nowrap="">
+	    			<img src="/com.sap.portal.theming.webdav.themeswebdavlistener/prtl/../common/1x1.gif" alt="" class="prtlHeaderNotchImgWidth"></td>
+	    				
+						<td nowrap="" ti="0" tabindex="0" class="prtlHdrWelcome" id="welcome_message" title="Welcome   PRATYUSH  SHARMA .">
+							Welcome   PRATYUSH  SHARMA .
+						</td>
+					
+				
+				<td class="prtlHdrBrandImgContainer" ti="-1">&nbsp;&nbsp;
+				</td>
+			
+				<td class="prtlHeaderFunctionsTable">
+					<table padding="0" border="0" border-collapse="collapse" class="prtlHeaderFunctionsContainer" height="100%">
+						<tbody><tr>
+							
+								<td nowrap="">
+								
+									<!-- old help -->
+									<a class="urLnkFunction" id="Link11e6daf6" ct="LN" rel="noopener noreferrer" st="" tabindex="0" ti="0" title="Display the online help for more information about the portal" onkeydown="return (sapUrMapi_Link_activate('Link11e6daf6',event))" href="#" target="" onclick="return htmlbDoEvent(this,'C','onclick','0','htmlb_4165_htmlb_1226',1,1,'',0);">
+                                      
+                                      <span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">Help</span></span></a>									
+								 
+								</td>
+							
+							<td nowrap=""></td>
+						
+            	            <td>
+                	        
+								<table padding="0" border="0" border-collapse="collapse" class="prtlHeaderFunctionsContainer" height="100%">
+									<tbody><tr>
+										
+											<td nowrap="" class="prtlHdrSep">&nbsp;</td>
+										
+    										<td nowrap="">
+    										<!--<a class="urLnkFunction" id="Link1337bdc4" ct="LN" rel="noopener noreferrer" st="" tabindex="0" ti="0" title="End&#x20;the&#x20;current&#x20;portal&#x20;session&#x20;and&#x20;log&#x20;off" href="javascript:openLogoffMsg();" target=""><span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;"white-space:nowrap;>Log&#x20;off</span></span></a>-->
+    										 <a class="urLnkFunction" id="Link159d2e4d" ct="LN" rel="noopener noreferrer" st="" tabindex="0" ti="0" title="End the current portal session and log off" onkeydown="return (sapUrMapi_Link_activate('Link159d2e4d',event))" href="#" target="" onclick="return htmlbDoEvent(this,'C','onclick','0','htmlb_4165_htmlb_1226',2,1,'',0);">
+                                                  
+                                                  <span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">Log off</span></span></a>
+    										</td>	    							  	
+    								   
+									</tr>
+								</tbody></table>
+							
+						</td>
+					</tr>
+				</tbody></table>
+			</td>
+			
+  		    <td nowrap="" class="prtlHdrLogoContainer">&nbsp;
+  		    	
+				 	 <span tabindex="0" id="myTable-skipend" ti="0" onkeydown="sapUrMapi_skip('myTable',event);"></span>
+				 
+  		    </td>
+		</tr>
+		</tbody>
+	</table>
+	<input type="hidden" name="htmlbfrm_htmlb_4165_htmlb_1226_0" value="2;LogoffLink;2;0;HelpLink;1;0;2;@csh@.event.ButtonClickEvent;@0@;1;@csh@.Link;"><input type="hidden" id="htmlb_4165_htmlb_1226_complete" code="OK"><script defer="">function Link11e6daf6_click(htmlbevent){javascript:openHelp();;}
+
+function Link11e6daf6_onclick(htmlbevent){htmlb_formid = 'htmlb_4165_htmlb_1226';javascript:openHelp();;}function Link159d2e4d_click(htmlbevent){javascript:openLogoffMsg();;}
+
+function Link159d2e4d_onclick(htmlbevent){htmlb_formid = 'htmlb_4165_htmlb_1226';javascript:openLogoffMsg();;}var Link11e6daf6= new _htmlbLink("htmlb_4165_htmlb_1226","Link11e6daf6");var Link159d2e4d= new _htmlbLink("htmlb_4165_htmlb_1226","Link159d2e4d");var MessageBar72e525ed= new _htmlbMessageBar("htmlb_4165_htmlb_1226","MessageBar72e525ed","htmlb_4165");document.getElementById('readyState').value = "true";</script></form>
+ </td></tr></tbody></table>
+
+
+
+ <form name="backTargetForm" style="display:none;position:absolute;top:-5000;left:-5000" action="/irj/servlet/prt/portal/prtroot/com.sap.portal.navigation.masthead.BackTargetComponent" method="POST">
+ 	<input type="hidden" name="backTarget_submit" value="true">
+ </form>
+ 
+<script>
+ 
+ 		if (disablePersonalize) {
+			EPCM.raiseEvent("urn:com.sapportals:navigation", "PersonalizePortalDisable", "");
+ 		}
+  
+setFocusOnHeader();
+EPCM.subscribeEvent("urn:com.sapportals.portal:browser","load",setFocusOnHeader);
+var showPersonalize = false;
+personalizeOptionMenu.buildOptionMenu = function(ev)
+{
+	try
+	{
+		var menuId = 'null';
+		if (menuId == null)
+		  return;
+		var menu = mf_PopupMenu_getObj(menuId);
+		//removing all current elements
+		var len = menu.items.length;
+		for(var i = 0 ; i < len ; i++){
+			var currItem = mf_PopupMenu_getItemByIdx(menu, 0);
+			mf_PopupMenu_removeItem(menu, currItem);
+		}
+		if(typeof(ev.dataObject) == "string")
+		{
+			var arr = ev.dataObject.split("%%");
+			var dataObject = new Object();
+			dataObject.expand = eval(arr[0]);
+			dataObject.refresh = eval(arr[1]);
+			dataObject.personalize = eval(arr[2]);
+			dataObject.help = eval(arr[3]);
+			dataObject.details = eval(arr[4]);
+			dataObject.print = eval(arr[5]);
+			dataObject.favorites = eval(arr[6]);
+			dataObject.title = arr[7];
+		}
+		else
+		{
+			var dataObject = ev.dataObject;
+		}
+        		
+  		  if (!disablePersonalize){
+		    var item = createMenuItem("GlobalSettingsMenuItem","Global Settings","parent.runPersonalizePortal();");
+ 		    mf_PopupMenu_addItem(menu, item);		
+  		  }
+  		
+
+		if(dataObject.personalize) {
+		  var item = createMenuItem("ThisPageMenuItem","Personalize This Page","parent.EPCM.raiseEvent('urn:com.sapportals:navigation','PersonalizeWorkArea','');");
+ 		  mf_PopupMenu_addItem(menu, item);		
+		}
+		if(dataObject.help)
+		{
+		  var item = createMenuItem("HelpMenuItem","Help","parent.EPCM.raiseEvent('urn:com.sapportals:navigation','HelpWorkArea','');");
+ 		  mf_PopupMenu_addItem(menu, item);		
+		}
+		mf_PopupMenu_apply(menu);	
+	}	
+	catch(e){
+	}
+} 
+personalizeOptionMenu.addOptionMenu = function(ev)
+{
+	if (!showPersonalize){
+		return;
+	}
+	var str = ev.dataObject;
+	var arr = str.split("%%");
+	var title = arr[0];
+	var id = arr[1];
+	var parameter = arr[1];
+	var raiseStr = "parent.EPCM.raiseEvent(\"com.sap.portal.navigation\" , \"PageOptionClicked\" , \" " + parameter + "\")";
+	var menuId = 'null';
+	var menu = mf_PopupMenu_getObj(menuId);
+    var item = createMenuItem(id,title,raiseStr);
+	mf_PopupMenu_addItem(menu, item);		
+	mf_PopupMenu_apply(menu);
+}
+
+personalizeOptionMenu.removeOptionMenu = function(ev)
+{
+	var id = ev.dataObject;
+
+	var menuId = 'null';
+	var menu = mf_PopupMenu_getObj(menuId);
+	
+	var currItem = findMenuItemById(menu, id);
+	mf_PopupMenu_removeItem(menu, currItem);
+    mf_PopupMenu_apply(menu);
+}
+
+ 
+
+</script>
+</td></tr><tr><td><span style="margin:0;padding:0" id="trayCover_page0ivu1"><input type="hidden" name="Tray2cc3fc_es" id="Tray2cc3fc_es" value="false"><table border="0" cellpadding="0" cellspacing="0" id="Tray2cc3fc" ct="TY" st="+" o="true" class="urTrcWhlBox" onkeydown="sapUrMapi_Tray_keydown('Tray2cc3fc',event);" style="width:100%;"><tbody><tr><td><table border="0" cellpadding="0" cellspacing="0" id="Tray2cc3fc-hd" class="urTrcHdTrn"><tbody><tr><td nowrap=""><div class="urTrcTitHdr">IMPORTANT NOTICE</div></td><td class="urTrcHdCtrl">&nbsp;</td><td class="urTrcHdIco" oncontextmenu="return false" nowrap="" width="100%"><button tabindex="0" ti="0" type="button" tp="MNU" id="Tray2cc3fc-menu" class="urTrcMenuIcoTrn" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif" title="Option menu of tray" onclick="htmlb_TrayShowOptionMenu('Tray2cc3fc','HoverMenu3a2429f9','null', event)" onkeydown="htmlb_TrayShowOptionMenu('Tray2cc3fc','HoverMenu3a2429f9','null', event)" oncontextmenu="htmlb_TrayShowOptionMenu('Tray2cc3fc','HoverMenu3a2429f9','null', event)" style="background-color:transparent;border:none;"></button><button type="button" tabindex="-1" class="urTrcExpOpenIcoTrn" usedclasses="urTrcExpClosedIcoTrn" id="Tray2cc3fc-exp" tp="BTN" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif" title="Collapse tray" onclick="if (htmlb_TrcToggle('Tray2cc3fc','1', event)) {pageSupport._ivuToogle('page0ivu1');}" style="background-color:transparent;border:none;"></button></td></tr></tbody></table></td></tr></tbody><tbody id="Tray2cc3fc-tbd"><tr><td valign="top" class="urTrcBodyBox"><table border="0" cellpadding="0" cellspacing="0" width="100%" id="Tray2cc3fc-height"><tbody><tr><td valign="top" style="width:100%;height:100%;"><div id="Tray2cc3fc-bd" class=" urTrcBodyBoxBdr" cntheight="" scrlmode="visible" style="width:100%;height:100%;"><script type="text/javascript">document.write('<iframe  frameborder="0"  id="ivuFrm_page0ivu1" name="IMPORTANT NOTICE " title="IMPORTANT NOTICE " src="&#x2f;irj&#x2f;servlet&#x2f;prt&#x2f;portal&#x2f;prtroot&#x2f;pcd&#x21;3aportal_content&#x21;2fevery_user&#x21;2fgeneral&#x21;2fdefaultDesktop&#x21;2fframeworkPages&#x21;2fframeworkpage&#x21;2fIMPORTANT_NOTICE_FOR_USERS?windowId=' + EPCM.getUniqueWindowId() +'&catalogWindowID=' + EPCM.getUniqueWindowId() +'"  style="height:70px;width:100%;"  hasTray="true"  fixedHeight="70px"  ></iframe>');</script><iframe frameborder="0" id="ivuFrm_page0ivu1" name="IMPORTANT NOTICE " title="IMPORTANT NOTICE " src="/irj/servlet/prt/portal/prtroot/pcd!3aportal_content!2fevery_user!2fgeneral!2fdefaultDesktop!2fframeworkPages!2fframeworkpage!2fIMPORTANT_NOTICE_FOR_USERS?windowId=WID1784366751382&amp;catalogWindowID=WID1784366751382" style="height:70px;width:100%;" hastray="true" fixedheight="70px" cd_frame_id_="a5f55adf55d591893bee744807c565c4"></iframe><span tp="END" ti="0" tabindex="0"></span></div></td></tr></tbody></table></td></tr></tbody></table><script defer="">sapUrMapi_Tray_RegisterCreate('Tray2cc3fc',false,false)</script></span></td></tr><tr><td>
+<!-- EPCF: Component com.sap.portal.navigation.toplevel.default, mkpcajachcpieonlljddkjjpheilnekn -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+var ZKey          =  90;
+var zKey          = 122;
+var BKey          =  66;
+var bKey          =  98;
+var leftKeyCode   =  37;
+var rightKeyCode  =  39;
+var upKeyCode     =  38;
+var downKeyCode   =  40;
+
+var levels                = 2;
+var displayOverflow       = 2;
+
+var drillDownLevel        = 2;
+var isSection508SupportOn = false;
+var isRtL                 = false;
+
+var isOneLevelTLN =false; //if this is the one level TLN is set to true
+var idNode=0;
+var levelTLN=0;
+
+
+
+
+		var navPathIndexList = new Array(0, 0, 0); 
+ 
+
+function DoOnLoad() {
+	
+   if(gIsLoaded) {
+	   return;
+   }
+   gIsLoaded = true;
+  
+		renderMenu();
+   
+	printLevel1Table(gNavTree,navPathIndexList[0],navPathIndexList[0]);
+	printLevel2Table(gNavTree.children[navPathIndexList[0]],navPathIndexList[1],navPathIndexList[1]);
+
+	
+   gLevelOneActiveID=0;
+   gLevelOneOldActiveID=0;
+   SetTLNHeightAndSize();
+   SetTLNHeightAndSize();//IE Bug?
+   SetTopPosition();
+   
+   if(gIsPreviewMode) {
+	  PrintHoveringTLN();
+   }
+
+	
+}
+
+function PrintHoveringTLN() {
+	gTLNNum = 2;
+	var id = 1;
+	gLevelOneHoverID = id;
+	gHoverMode = true;
+
+
+	printLevel1Table(gNavTree, gLevelOneActiveID, id);
+	printLevel2Table(gNavTree.children[id], gLevelTwoActiveID, id);
+
+
+
+	gHoverMode = false;
+	SetTLNSize(true);
+	SetTopPosition();
+}
+
+function OpenHoverMenu(myTLNHoverMenu,event){
+	try{
+	sapUrMapi_PopupMenu_showMenu('MenuScroll',myTLNHoverMenu,null,event)
+	}
+	catch(e)
+	{
+	}
+}
+
+function ScrollTLN(side) {
+   //If preview mode do nothing
+   if (gIsPreviewMode) {
+	  return;
+   }
+   var offset        = side=='RIGHT'? 5 : -5;
+   var divElement    = TLN_getElementById("TLNDiv");
+   var divScrollLeft = divElement.scrollLeft;
+
+   var levelOneEndElem = TLN_getElementById("LevelOneEnd");
+
+   var levelTwoEndElem = TLN_getElementById("LevelTwoEnd");
+   if(isRtL) {
+	  divElement.scrollLeft -= offset;
+   } else {
+	  var leftPos = parseInt(divElement.style.left);
+	  if(isNaN(leftPos)) {
+		 leftPos = 0;
+	  }
+	  leftPos -= offset;
+	  if(divScrollLeft>0) {
+		 leftPos -= divScrollLeft;
+		 divElement.style.width = parseInt(divElement.style.width) + divScrollLeft;
+		 divElement.scrollLeft = 0;
+	  }
+	  // Exceeding minimum?
+	  if(leftPos > gLeftPos && offset < 0) {
+		 return;
+	  }
+	  // Exceeding maximum?
+
+	  if(levelOneEndElem.offsetLeft + leftPos + gLeftPos < divElement.parentNode.offsetWidth &&
+		 levelTwoEndElem.offsetLeft + leftPos + gLeftPos < divElement.parentNode.offsetWidth && offset > 0) {
+		 return;
+	  }
+
+	  divElement.style.left  = leftPos;
+	  divElement.style.width = parseInt(divElement.style.width) + offset;
+   }
+}
+
+
+
+var actionForLongTitles = "Allow";
+var maxTitleLength      = 30;
+
+function render(level, id, isActive, isHover, isLast, firstLevelStyle) {
+	var tdClassName       = "prtlTopNav";
+	var aClassName        = "prtlTopNav";
+	var lastTD            = "";
+	var sepTD             = ""
+	var sepClassSuffix    = "";
+	var onMouseClickEvent = " onclick=\"doMouseClick("+level+","+id+");return false;\" ";
+	var onMouseClickEventDelayed = " onclick=\"nervousFingerHandling("+level+","+id+");return false;\" ";
+	var onMouseEnterEvent = ""
+
+	if(gHoverMode) {
+		sepClassSuffix = "Hover";
+	}
+	if(level==1 || firstLevelStyle)	{
+		tdClassName += "1stLvl";
+		if(isHoveringOn) {
+		   onMouseEnterEvent = " onmouseover=\"doOnMouseEnter("+level+","+id+")\" ";
+		}
+	} else {
+		tdClassName += "2ndLvl";
+		aClassName  += "2nd";
+		if(!isLast) {
+		   sepTD =" <TD nowrap class=\"prtlTopNav2ndLvlSep"+sepClassSuffix+"\"> | </TD>"
+		}
+	}
+	if(isActive) {
+		tdClassName += "-a";
+		aClassName  += "Act";
+	} else {
+		tdClassName += "-i";
+		aClassName  += "Lnk";
+	}
+	if((level==1 || firstLevelStyle) && isHover && !isActive) {
+		tdClassName = "prtlTopNav1stLvlHover";
+		aClassName  = "prtlTopNavLnkHover";
+	}
+	if(gHoverMode && (level==2)) {
+		tdClassName = "prtlTopNav2ndLvl-iHover";
+		aClassName  = "prtlTopNav2ndLnk";
+	}
+
+	var title508     = "";
+	var nodeName     = "";
+	var accessKey    = "";
+	var tabIndex     = "0";
+	var escTitle508 = "";
+	var escVisibleTitle = "";
+	var visibleTitle = this.title;
+	if(actionForLongTitles=="Truncate" && this.title.length>maxTitleLength) {
+		visibleTitle = this.title.substring(0,maxTitleLength) + "...";
+		// In case of an accessible user, this title will be overriden
+		title508 = " title=\"" + this.title + "\"";
+	}
+	//allow stopping at the TLN with tab also when not in ACC mode
+	if (id==0){
+		if (level==1){
+			tabIndex = "0";
+		}
+	}
+	
+			//add tooltip title when not in accessibility mode
+			title508 = " title=\"" + this.tooltip + "\" ";
+    
+	var curOnMouseClickEvent;
+	if (EPCM.getNervousFingerTimeoutValue() == "0") {
+		curOnMouseClickEvent = onMouseClickEvent;
+	} else	{
+		curOnMouseClickEvent = onMouseClickEventDelayed;
+	}	
+	
+escTitle508 = escapeHTML(title508);
+escVisibleTitle = escapeHTML(visibleTitle);
+	
+   return "<TD nowrap id=\"navNode_" + level + "_" + id + "\" " +
+		  "onkeydown=\"navNodeKeyDownHandler(" + level + ", " + id + ")\" " +
+		  "class=\"" + tdClassName + "\" " + curOnMouseClickEvent + onMouseEnterEvent + ">" +
+		  "<A id=\"navNodeAnchor_" + level + "_" + id + "\" " + escTitle508  + " href=\"#\" " + nodeName + " class=\"" + aClassName + "\" tabIndex=\"" + tabIndex + "\" " + ">" + escVisibleTitle + "</A>" +
+		  "</TD>" + sepTD + lastTD;
+}
+
+function escapeHTML(text){
+	return text.replace(/[\u0000-\u002F\u003A-\u0040\u005B-\u0060\u007B-\u00FF]/g, function(c) {
+		return '&#' + ('000' + c.charCodeAt(0)).slice(-4) + ';';
+		});
+	}
+
+
+function navNodeKeyDownHandler(level, position) {   
+var keyCode = window.event.keyCode;
+   switch(window.event.keyCode) {
+	  case leftKeyCode:  if(isRtL) {
+							moveFocusToNavNode(level, position, "right"); break;
+						 } else {
+							moveFocusToNavNode(level, position, "left"); break;
+						 }
+	  case rightKeyCode: if(isRtL) {
+							moveFocusToNavNode(level, position, "left"); break;
+						 } else {
+							moveFocusToNavNode(level, position, "right"); break;
+						 }
+	  case upKeyCode:    moveFocusToNavNode(level, position, "up"   ); break;
+	  case downKeyCode:  moveFocusToNavNode(level, position, "down" ); break;
+	  default: if((keyCode==ZKey || keyCode==zKey) && window.event.altKey) {
+				  setFocusToFirstOrLastNav(false);
+			   } else if((keyCode==ZKey || keyCode==zKey) && window.event.altKey && window.event.shiftKey) {
+				  setFocusToFirstOrLastNav(true);
+			   }; break;
+   }
+   return true;
+}
+
+var numOfNodes         = new Array();
+currentLevelOneNavNode = 0;
+
+function moveFocusToNavNode(level, position, direction) {
+   var numberOfNodes = 0;
+   if(levels==1) {
+	  numberOfNodes = gNavTree.children.length;
+   } else if(level==1) {
+	  numberOfNodes = gNavTree.children.length;
+   } else {
+	  numberOfNodes = gNavTree.children[currentLevelOneNavNode].children.length;
+   }
+   if(direction=="left") {
+	  if(position==0) {
+		 TLN_getElementById("navNodeAnchor_" + level + "_" + (numberOfNodes-1)).focus();         
+	  } else {
+		 TLN_getElementById("navNodeAnchor_" + level + "_" + (position-1)).focus();
+	  }
+   } else if(direction=="right") {
+	  if(position==(numberOfNodes-1)) {
+		 TLN_getElementById("navNodeAnchor_" + level + "_0").focus();
+	  } else {
+		 TLN_getElementById("navNodeAnchor_" + level + "_" + (position+1)).focus();
+	  }
+   } else if(direction=="up" && level>1) {
+	  TLN_getElementById("navNodeAnchor_" + (level-1) + "_0").focus();
+   } else if(direction=="down") {
+	  if(level<levels) {
+		 TLN_getElementById("navNodeAnchor_" + (level+1) + "_0").focus();
+	  } else { // Goto the UIService's topmost node
+		 // Option: To DTN...
+	  }
+   }
+}
+
+function setFocusToFirstOrLastNav(focusOnFirst)
+{
+	var id = focusOnFirst ? "TLNTable" : "TLNLeaving"
+	document.getElementById(id).focus();
+/*   var name = focusOnFirst ? "firstTLNNavNode" : "lastTLNNavNode";
+   document.getElementsByName(name)[0].focus();*/
+}
+
+	
+
+var activeOneId = -1;
+function keepTLNFocus(level,id)
+{
+	
+	var id = (level==1)? "navNode_1_" + id : "navNode_2_" + id;
+	
+	var tdNode = TLN_getElementById(id);
+	if(tdNode!="undefined"	&& tdNode!=null)
+		tdNode.children[0].focus();
+}
+
+function UpdateAndClose(level, id){
+	doMouseClick(level, id);
+	/*var menu = mf_PopupMenu_getObj(myTLNHoverMenu);
+	menu.self.close();*/
+}
+
+var timeout;
+function nervousFingerHandling (level, id) {	
+	var later = function(){
+		timeout = null;		
+		doMouseClick(level, id);		
+	};
+	var callNow = !timeout;
+	clearTimeout(timeout);
+	var wait = EPCM.getNervousFingerTimeoutValue();
+	var intWait = parseInt(wait, 10);
+	timeout = setTimeout(later, intWait);			
+}
+
+function doMouseClick(level, id) {
+	var cancelled = false;
+	var activeOneId_OrigValue = activeOneId;
+	var gLevelOneOldActiveID_OrigValue = gLevelOneOldActiveID;
+	var gLevelOneActiveID_OrigValue = gLevelOneActiveID;
+	//If preview mode do nothing
+	if (gIsPreviewMode)
+		return;
+  // For ACC users the focus should stay on the TLN
+	if(isSection508SupportOn)
+		window.setTimeout("keepTLNFocus(" + level +"," +id+ ")",1500);
+	if (level == 1)
+	{
+		curNode = gNavTree.children[id];
+		if (!EPCM.getGlobalDirty())
+		{
+			printLevel1Table(gNavTree, id);
+			printLevel2Table(curNode, -1, -1, true);
+		}
+		else
+		{
+			activeOneId = gLevelOneActiveID;
+			
+			//saving the old active id, in case we need to still keep it:
+			//When navigating in the TLN when work protect is enabled and its configured to open a navigation
+			//in a new window, then the active TLN first level should be the old one, and not the updated new value.
+			gLevelOneOldActiveID =  gLevelOneActiveID; 		
+			gLevelOneActiveID = id;
+		}
+		if (curNode.showType == 1)
+		{
+			if (curNode.windowFeatures == "")
+			  winFeatures = "height=" + curNode.windowHeight + ", width=" + curNode.windowWidth + ",toolbar,location,status,scrollbars,directories,menubar,resizable"
+			else
+			{	
+				winFeatures = curNode.windowFeatures;
+				if (curNode.windowFeatures.indexOf("height") == -1)  
+					winFeatures = "height=" + curNode.windowHeight + ", "+winFeatures;
+				if (curNode.windowFeatures.indexOf("width") == -1)
+					winFeatures = "width=" + curNode.windowWidth + ", "+winFeatures;
+			}
+			//we must add ExecuteLocally=true because the navigation came from TLN
+			//(if the node name does not contain it already).
+			if(curNode.name.indexOf("ExecuteLocally") < 0) {
+				if(curNode.name.indexOf("?") > 0) {
+					curNode.name += "&ExecuteLocally=true";
+				}
+				else {
+					curNode.name += "?ExecuteLocally=true";
+				}
+			}
+			cancelled =	EPCM.doNavigate(curNode.name,1, winFeatures, curNode.windowName);
+		}
+		else 
+		{
+			 	
+				var additionalParams = "InitialNodeFirstLevel=true";
+			
+			//check if the node has paremeters already.
+			if(curNode.name.indexOf("?") > 0) {
+				additionalParams = "&" + additionalParams;
+			}
+			else {
+				additionalParams = "?" + additionalParams;
+			}
+			cancelled = EPCM.doNavigate(curNode.name+additionalParams);
+		}
+		//if first level in the TLN was pressed and in on unsaved data popup cancel button choosed,
+		//than we need to revert all active id's calculations.
+		if(cancelled) 
+		{
+			activeOneId = activeOneId_OrigValue;
+			gLevelOneOldActiveID = gLevelOneOldActiveID_OrigValue;
+			gLevelOneActiveID = gLevelOneActiveID_OrigValue;
+		}
+	}
+	else
+	{
+		if (gLevelOneHoverID != -1)
+			gLevelOneActiveID = gLevelOneHoverID;
+		activeOneId = gLevelOneActiveID;
+			
+		curNode = gNavTree.children[gLevelOneActiveID].children[id];
+
+    
+		if ((curNode.showType == 0) && !EPCM.getGlobalDirty()) {
+		
+			printLevel1Table(gNavTree, gLevelOneActiveID, gLevelOneHoverID);
+			printLevel2Table(gNavTree.children[gLevelOneActiveID], id, gLevelTwoHoverID);
+
+			var additionalParams = "NavPathUpdate=false";
+			//check if the node has paremeters already.
+			if(curNode.name.indexOf("?") > 0) {
+				additionalParams = "&" + additionalParams;
+			}
+			else {
+				additionalParams = "?" + additionalParams;
+			}
+			EPCM.doNavigate(curNode.name + additionalParams);
+		}
+		else {
+			if (curNode.showType == 0) {
+			EPCM.doNavigate(curNode.name);
+	  }
+			else {
+		if (curNode.windowFeatures == "")
+		    winFeatures = "height=" + curNode.windowHeight + ", width=" + curNode.windowWidth + ",toolbar,location,status,scrollbars,directories,menubar,resizable"
+				else {	
+			winFeatures = curNode.windowFeatures;
+			if (curNode.windowFeatures.indexOf("height") == -1)  
+				winFeatures = "height=" + curNode.windowHeight + ", "+winFeatures;
+			if (curNode.windowFeatures.indexOf("width") == -1)
+				winFeatures = "width=" + curNode.windowWidth + ", "+winFeatures;
+		}
+				//we must add ExecuteLocally=true because the navigation came from TLN
+				//(if the node does not contain it already).
+				if(curNode.name.indexOf("ExecuteLocally") < 0) {
+					if(curNode.name.indexOf("?") > 0) {
+						curNode.name += "&ExecuteLocally=true";
+					}
+					else {
+						curNode.name += "?ExecuteLocally=true";
+					}
+				}
+		  EPCM.doNavigate(curNode.name, curNode.showType, winFeatures,curNode.windowName);
+	  }
+	}
+		if (activeOneId != -1)
+		{
+			//if activeOneId was changed then update gLevelOneActiveID
+			gLevelOneActiveID = activeOneId;
+			activeOneId = -1;
+		}
+	}
+}
+
+
+function onUpdateTLN(eventObj) {
+   //Find the nodeid in the navigation tree
+   for(i=0;i<gNavTree.children.length;i++) {
+	  if(gNavTree.children[i].name==eventObj.dataObject) {
+
+
+
+		 printLevel1Table(gNavTree, i);
+		 printLevel2Table(gNavTree.children[i], -1);
+
+
+
+		 currentLevelOneNavNode = i;
+		 SetTLNSize(true);
+		 adjustFocusToNode(TLN_getElementById("navNode_1_" + i).firstChild);
+		 return;
+	  } else {
+		 for(j=0;j<gNavTree.children[i].children.length; j++) {
+			if(gNavTree.children[i].children[j].name==eventObj.dataObject) {
+
+
+
+			   printLevel1Table(gNavTree, i);
+			   printLevel2Table(gNavTree.children[i], j);
+
+
+
+			   SetTLNSize(true);
+			   adjustFocusToNode(TLN_getElementById("navNode_2_" + j).firstChild);
+			   return;
+			}					
+		 }
+	  }
+   }
+}
+
+function getNavigationParams(currentLevel, addNavPathUpdate){
+  // calculating the DrillDownLevels that should be applied
+  var currentDrillDownLevel = drillDownLevel - currentLevel;
+  var ret ="";
+  var prefix = "?";
+  if (addNavPathUpdate){
+     ret = prefix+"NavPathUpdate=false";
+     prefix = "&";
+  }
+  if (eval(currentDrillDownLevel > 0)){
+     ret = ret+prefix+"DrillDownLevel="+currentDrillDownLevel;
+     prefix = "&";     
+  }
+  return ret;
+}
+
+function onUpdateTLNByBrowser(eventObj) {
+   //Find the nodeid in the navigation tree
+   for(i=0;i<gNavTree.children.length;i++) {
+	  for(j=0;j<gNavTree.children[i].children.length; j++) {
+		 var name = gNavTree.children[i].children[j].name + "/";
+		 if(eventObj.dataObject==gNavTree.children[i].children[j].name || 
+			eventObj.dataObject.indexOf(name)!= -1) {
+
+
+
+			printLevel1Table(gNavTree, i);
+			printLevel2Table(gNavTree.children[i], j);
+
+
+			SetTLNSize(true);
+			adjustFocusToNode(TLN_getElementById("navNode_2_" + j).firstChild);
+			return;
+		 }
+	  }				
+	  if(eventObj.dataObject.indexOf(gNavTree.children[i].name)!=-1) {
+
+
+
+		 printLevel1Table(gNavTree, i);
+		 printLevel2Table(gNavTree.children[i], 0);
+
+
+
+		 currentLevelOneNavNode = i;
+		 SetTLNSize(true);
+		 adjustFocusToNode(TLN_getElementById("navNode_1_" + i).firstChild);
+		 return;
+	  }
+   }
+}
+
+
+function onUpdateTLN2(eventObj)
+{
+   
+   var index1st;
+   var index2nd;
+   var navArray;
+   
+      
+   //get the last path indexes for the context    
+   var navArray = EPCM.getSAPTop().gHistoryFrameworkObj.getLastVisitedPathIndexes();
+   if (navArray==null)
+   {
+   	navArray = new Array();
+    navArray[0] = 0;
+    navArray[1] = 0; 
+   }
+
+   var pathLength = navArray.length;
+   if (pathLength <1){
+     return;
+   }
+   index1st = navArray[0];
+   if(isHoveringOn) {
+	   gLevelOneHoverID = index1st;
+   }	   
+   if(pathLength>=2){
+      index2nd = navArray[1];
+   }
+   currentLevelOneNavNode = index1st;
+   if(index2nd==null || index2nd=="undefined")
+     index2nd = -1;
+   if(pathLength==1)
+   {
+      
+   		printLevel1Table(gNavTree, index1st);
+   		printLevel2Table(gNavTree.children[index1st],index2nd);
+ 	
+	 	
+	 	SetTLNSize(true);
+	 	adjustFocusToNode(TLN_getElementById("navNode_1_" + index1st).firstChild);
+	 	return;
+	}
+	
+	   printLevel1Table(gNavTree, index1st);
+	   printLevel2Table(gNavTree.children[index1st], index2nd);
+	   
+		   SetTLNSize(true);
+		   
+		   adjustFocusToNode(TLN_getElementById("navNode_2_" + index2nd).firstChild);
+		   	
+	if (isOneLevelTLN==true)
+	{
+		keepTLNFocus(levelTLN,idNode);
+		
+		}
+			
+		   return;
+}
+    
+function createMenuItem(id, text, action){
+  var item = mf_PopupMenu_createItem(id);
+  item.Text = text;
+  item.Enabled = true;
+  item.CanCheck = false;
+  item.Checked = false;
+  item.HasIcon = false;
+  item.HasSeparator = false;
+  item.HasEllipsis = false;
+  item.HasSubMenu = false;
+  // HACK: uses sapPopupStore to hide the menu
+  var fixedAction = "parent.sapPopupStore[0].onblur(); " + action;
+  item.POPUPMENUITEMSELECT =  fixedAction;
+  return item;
+}
+
+function renderMenu()
+{	
+	//the amount of entry points
+	var numOfEntryPoint = gNavTree.children.length;
+	
+	//the htmlb hover menu
+	var menu = mf_PopupMenu_getObj(myTLNHoverMenu);
+	var level = 0;
+	
+	
+		level = 1;
+	
+	
+	//filling the menu
+	try {
+		for(var i=0; i<numOfEntryPoint; i++) 
+		{								      	
+			var item = createMenuItem(i,gNavTree.children[i].title.substring(0,maxTitleLength),"parent.UpdateAndClose("+level+","+i+");");
+			mf_PopupMenu_addItem(menu, item);		
+		}
+		mf_PopupMenu_apply(menu);
+		
+    	}catch(e){}										   
+}
+    
+function onUpdateTLNByBrowser2(eventObj)
+{
+   
+
+   var index1st;
+   var index2nd;
+   var navArray;
+   
+   //get the last path indexes for the context    
+   var entry = EPCM.getSAPTop().gHistoryFrameworkObj.GetLastEntry();
+   if (entry==null)
+   {
+   	navArray = new Array();
+    navArray[0] = 0;
+    navArray[1] = 0; 
+   }
+   else
+   {
+   	navArray = entry.getPathIndexes();
+   }   	    
+   
+   var pathLength = navArray.length;
+   if (pathLength <1){
+     return;
+   }
+   index1st = navArray[0];   
+   if(isHoveringOn) {
+   	gLevelOneHoverID = index1st;
+   }
+   if(pathLength>=2){
+      index2nd = navArray[1];
+   }
+   if(index2nd==null || index2nd=="undefined")
+     index2nd = -1;
+   
+	
+		printLevel1Table(gNavTree, index1st);
+		printLevel2Table(gNavTree.children[index1st],index2nd);
+	
+	if(pathLength>=2)
+	{
+		SetTLNSize(true);
+		
+		adjustFocusToNode(TLN_getElementById("navNode_2_" + index2nd).firstChild);
+		
+		if (isOneLevelTLN==true)
+		{
+			keepTLNFocus(levelTLN,idNode);
+			
+			
+		}
+		return;
+	}
+	currentLevelOneNavNode = index1st;
+	SetTLNSize(true);
+	
+	adjustFocusToNode(TLN_getElementById("navNode_1_" + index1st).firstChild);
+	
+	if (isOneLevelTLN==true)
+	{
+		keepTLNFocus(levelTLN,idNode);
+		
+	}
+	return;
+}
+
+
+EPCM.subscribeEvent("urn:com.sapportals:navigation", "UpdateTLNByBrowser", onUpdateTLNByBrowser2);
+EPCM.subscribeEvent("urn:com.sapportals:navigation", "UpdateTLN"         , onUpdateTLN2         );
+
+
+
+EPCM.subscribeEvent("urn:com.sapportals.portal:browser"    , "load"  , DoOnLoad);
+EPCM.subscribeEvent("urn:com.sapportals:toplevelnavigation", "Onload", DoOnLoad);
+
+</script><script>isHoveringOn=false;gNavTree = new NavNode("Top", "Top", 0, 0, 0, 0, '','',new NavNode("navurl\x3a\x2f\x2f41d1732356343c53bc8cf9e8f4e2bf9e", "Student\x20Self\x20Service\x20for\x20Group\x205", 0, "DefaultExternal", 0, 0, "","" ,new NavNode("navurl\x3a\x2f\x2fd5098d622f4c5213ca8449990ceda984", "Student\x20Self\x20Service", 0, "DefaultExternal", 0, 0, "","" )),new NavNode("navurl\x3a\x2f\x2ff164981acf859967e3fb83287dc8eac1", "Student\x20Self\x20Service\x20for\x20Group\x206", 0, "DefaultExternal", 0, 0, "","" ,new NavNode("navurl\x3a\x2f\x2fdc7573facf8d85038ca0fbeee9621af7", "Student\x20Self\x20Service", 0, "DefaultExternal", 0, 0, "","" )));</script>
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+		
+	<script defer="" language="JavaScript">ur_system.is508=false;ur_language="en";;</script><script defer="">sapUrMapi_init();</script><table cellspacing="0" cellpadding="0" width="100%" height=""><tbody><tr><td>	
+		<script language="JavaScript">htmlb_formid = 'htmlb_4166_htmlb_1227';var htmlb_messageBarId = 'MessageBar7be96dc8';</script><div class="urMsgBarStd" id="MessageBar7be96dc8" ct="MB" style="display:none;"><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td class="urTxtStd" valign="top"><img height="14px" width="14px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif" id="MessageBar7be96dc8-img" class="urMsgBarImg"></td><td class="urTxtStd"><span id="MessageBar7be96dc8-txt"></span></td></tr></tbody></table></div><form style="margin:0px 0px 0px 0px;" name="htmlb_4166_htmlb_1227" id="htmlb_4166_htmlb_1227" method="POST" action="/irj/servlet/prt/portal/prttarget/pcd!253aportal_content!252fevery_user!252fgeneral!252fdefaultDesktop!252fframeworkPages!252fframeworkpage.com!252esap!252eportal!252etopLevelNavigationiView/prteventname/HtmlbEvent/prtroot/com.sap.portal.navigation.portallauncher.default" onsubmit="return htmlbCheckSubmit('htmlb_4166_htmlb_1227');"><style type="text/css">    #BusyDiv{position: absolute;height: 99%;width: 99%;margin: 0px;padding: 0px;border-width: 0px;background-image: url(/htmlb/mimes/common/1x1.gif);background-repeat: repeat;overflow: hidden;cursor: wait;text-align: center;z-index: 999;}#BusyDiv div{width: 100%;height: 100%;background-image: url(/htmlb/mimes/common/loading/loading_ani.gif);background-position: center;background-repeat: no-repeat;margin-left: auto;padding: 0px;border-width: 0px;font-weight: bold;}</style><input type="hidden" name="htmlbevt_ty"><input type="hidden" name="htmlbdoc_id" value="htmlb_4166"><input type="hidden" name="htmlbevt_frm" value="htmlb_4166_htmlb_1227"><input type="hidden" name="htmlbevt_oid"><input type="hidden" name="htmlbevt_id" id="htmlbevt_id"><input type="hidden" name="htmlbevt_cnt"><input type="hidden" name="htmlbevt_par1"><input type="hidden" name="htmlbevt_par2"><input type="hidden" name="htmlbevt_par3"><input type="hidden" name="htmlbevt_par4"><input type="hidden" name="htmlbevt_par5"><input type="hidden" name="htmlbevt_par6"><input type="hidden" name="htmlbevt_par7"><input type="hidden" name="htmlbevt_par8"><input type="hidden" name="htmlbevt_par9"><input type="hidden" name="xsrfid" value="GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk"><input type="hidden" name="htmlbScrollX"><input type="hidden" name="htmlbScrollY"><input type="hidden" name="htmlbValueHelpFieldId" id="htmlbValueHelpFieldId" value=""><input type="hidden" id="readyState" value="false"><input type="submit" name="htmlb_submit" style="display:none;"><input type="hidden" name="htmlbJavaScriptPath" value="/htmlb/jslib/">			
+			<table id="TLNTable" hidefocus="-1" ti="0" name="TLNTable" style="padding: 0px; border: 0px; border-collapse: collapse; height: 46px;" onresize="SetTLNHeightAndSize()" class="prtlTopNavWhl">
+			  <tbody><tr>
+				<td id="NotchTD" name="NotchTD" nowrap="" class="prtlTopNavNotch" style="height: 43px;">&nbsp;</td>
+				<td>
+				  <div width="100%">&nbsp;</div>
+				  <div id="TLNDiv" name="TLNDiv" class="prtlTopNavContainer" onscroll="localScrollLeft = this.scrollLeft; adjustLeftAndWidth(this); return true;" onfocusin="adjustFocusToNode(event.srcElement);" style="height: 45px; left: 7px; width: 1256px; top: 173px;">
+					<!-- 1st level start -->
+					<div id="Level1DIV">
+					  <table id="level1" name="level1" style="padding:0; border:0; border-collapse:collapse;"><tbody><tr><td nowrap="" id="navNode_1_0" onkeydown="navNodeKeyDownHandler(1, 0)" class="prtlTopNav1stLvl-a" onclick="doMouseClick(1,0);return false;"><a id="navNodeAnchor_1_0" &#0032;title&#0061;&#0034;&#0034;&#0032;="" href="#" class="prtlTopNavAct" tabindex="0">Student Self Service for Group 5</a></td><td nowrap="" id="navNode_1_1" onkeydown="navNodeKeyDownHandler(1, 1)" class="prtlTopNav1stLvl-i" onclick="doMouseClick(1,1);return false;"><a id="navNodeAnchor_1_1" &#0032;title&#0061;&#0034;&#0034;&#0032;="" href="#" class="prtlTopNavLnk" tabindex="0">Student Self Service for Group 6</a></td><td id="LevelOneEnd" width="0"></td><td id="LevelOneEndSpace" nowrap="" class="prtlTopNav1stLvl-right">&nbsp;</td></tr></tbody></table>
+					</div>
+					<!-- 2nd level start -->
+					<div id="Level2DIV" class="prtlTopNav2ndLvlWhl">
+					  <table id="level2" name="level2" style="padding:0; border:0; border-collapse:collapse;" height="100%"><tbody><tr><td nowrap="" id="navNode_2_0" onkeydown="navNodeKeyDownHandler(2, 0)" class="prtlTopNav2ndLvl-a" onclick="doMouseClick(2,0);return false;"><a id="navNodeAnchor_2_0" &#0032;title&#0061;&#0034;&#0034;&#0032;="" href="#" class="prtlTopNav2ndAct" tabindex="0">Student Self Service</a></td><td id="LevelTwoEnd" width="0"></td><td id="LevelTwoEndSpace" nowrap="" class="prtlTopNav2ndLvlRight">&nbsp;</td><td nowrap="" class="prtlTopNav2ndLvlRight" style="width:100%;">&nbsp;</td></tr></tbody></table>
+					</div>
+					
+				  </div>
+				</td>
+				
+				<td nowrap="" id="LeftScroll" name="LeftScroll" class="prtlDivScrollerLeft" style="cursor: pointer; height: 45px; display: none;" onmousedown="StartScrollTLN('LEFT')" onkeydown="if(window.event.keyCode==13 || window.event.keyCode==32) { StartScrollTLN('LEFT' ); }" onkeyup="StopScrollTLN()" onmouseout="StopScrollTLN()" onmouseup="StopScrollTLN()">&nbsp;</td>
+				<td nowrap="" id="RightScroll" name="RightScroll" class="prtlDivScrollerRight" style="cursor: pointer; height: 45px; display: none;" onmousedown="StartScrollTLN('RIGHT')" onkeydown="if(window.event.keyCode==13 || window.event.keyCode==32) { StartScrollTLN('RIGHT'); }" onkeyup="StopScrollTLN()" onmouseout="StopScrollTLN()" onmouseup="StopScrollTLN()">&nbsp;</td>							
+				<td nowrap="" id="MenuScroll" name="MenuScroll" class="prtlDivListEntries" style="cursor: pointer; height: 45px; display: none;" onclick="OpenHoverMenu(myTLNHoverMenu,event)">
+					&nbsp;
+					<span usedclasses="urMnuRowDsblOn urMnuRowDsbl urMnuRow urMnuRowOn urMnuTxt urMnuDvdr urMnuScrDwn urMnuScrUp urMnuScrDwnDsbl urMnuScrUpDsbl urMnuChkRbgOn urMnuChkOn urMnuSubOn" id="htmlb_4166_htmlb_1227_1" style="position:absolute;left:25px;top:-5000px;display:block;overflow:hidden;width:1px;height:1px;"><div class="urMnu" onkeydown="me.sapUrMapi_PopupMenu_keyDown(window,'htmlb_4166_htmlb_1227_1',event);" onclick="me.ur_PopupMenu_click(window,'htmlb_4166_htmlb_1227_1',event);" oncontextmenu="me.ur_PopupMenu_click(window,'htmlb_4166_htmlb_1227_1',event);" onmousemove="me.htmlb_MnuToggle(window,'htmlb_4166_htmlb_1227_1',true,event)"><table border="0" cellpadding="0" cellspacing="0" id="htmlb_4166_htmlb_1227_1-r" visidx="0" viscnt="1000" ic="0" ct="POMN"><thead style="display:none;"><tr><td colspan="5" class="urMnuScrUp" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'htmlb_4166_htmlb_1227_1','false',false,event)" onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'htmlb_4166_htmlb_1227_1','false',true,event)" onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'htmlb_4166_htmlb_1227_1','false',true,event)"><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></thead><tbody><tr class="urMnuRowOff" id="0" att="" st="" ocl="parent.sapPopupStore[0].onblur(); parent.UpdateAndClose(1,0);" olc="" t="Student Self Service for Group"><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space: nowrap;">Student Self Service for Group</span></td><td class="urMnuSub">&nbsp;</td></tr><tr class="urMnuRowOff" id="1" att="" st="" ocl="parent.sapPopupStore[0].onblur(); parent.UpdateAndClose(1,1);" olc="" t="Student Self Service for Group"><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space: nowrap;">Student Self Service for Group</span></td><td class="urMnuSub">&nbsp;</td></tr></tbody><tfoot style="display:none;"><tr><td colspan="5" class="urMnuScrDwn" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'htmlb_4166_htmlb_1227_1','true',false,event)" onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'htmlb_4166_htmlb_1227_1','true',true,event)" onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'htmlb_4166_htmlb_1227_1','true',true,event)"><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></tfoot></table></div></span>
+				</td>	
+				<td nowrap="" id="HeightSpacer" name="HeightSpacer" style="display:none">&nbsp;</td>    
+			  </tr>
+			</tbody></table>
+		<input type="hidden" name="htmlbfrm_htmlb_4166_htmlb_1227_0" value="1;TLNHoverMenu;1;0;0;1;@csh@.hovermenu.HoverMenu;"><input type="hidden" id="htmlb_4166_htmlb_1227_complete" code="OK"><script defer="">var MessageBar7be96dc8= new _htmlbMessageBar("htmlb_4166_htmlb_1227","MessageBar7be96dc8","htmlb_4166");document.getElementById('readyState').value = "true";</script></form>
+	</td></tr></tbody></table>
+	
+
+<!-- Contnet Separator -->
+</td></tr><tr>
+		<td class="prtlTopNavContentSep">
+		</td> 
+	</tr> 
+<!-- end of content sparator -->
+
+<script>
+var myTLNHoverMenu = 'htmlb_4166_htmlb_1227_1';
+
+//var menuImage  = mf_PopupMenu_getObj('null');
+
+if(isIE) {
+   var table = document.getElementById('TLNTable');
+   var myParent = table.parentNode;
+   var highestTable = table;
+   while(myParent.tagName!="BODY") {
+	  if(myParent.tagName=="TABLE") {
+		 highestTable = myParent;
+	  }
+	  myParent = myParent.parentNode;
+   }
+   highestTable.onresize = SetTopPosition;
+}
+</script>
+
+
+
+<script>
+gNumOfTLNs++;
+</script>
+<tr><td>
+<!-- EPCF: Component com.sap.portal.navigation.pagetoolbar.PageToolbar, ofepibcjdgbncigbilhgkljpheilneko -->
+<script defer="" language="JavaScript">ur_system.is508=false;ur_language="en";;</script><script defer="">sapUrMapi_init();</script><table cellspacing="0" cellpadding="0" width="100%"><tbody><tr><td><script language="JavaScript">htmlb_formid = 'htmlb_4164_0';var htmlb_messageBarId = 'MessageBar4cb4595';</script><div class="urMsgBarStd" id="MessageBar4cb4595" ct="MB" style="display:none;"><table border="0" cellpadding="0" cellspacing="0"><tbody><tr><td class="urTxtStd" valign="top"><img height="14px" width="14px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif" id="MessageBar4cb4595-img" class="urMsgBarImg"></td><td class="urTxtStd"><span id="MessageBar4cb4595-txt"></span></td></tr></tbody></table></div><form style="margin:0px 0px 0px 0px;" name="htmlb_4164_0" id="htmlb_4164_0" method="POST" action="/irj/servlet/prt/portal/prttarget/pcd!253aportal_content!252fevery_user!252fgeneral!252fdefaultDesktop!252fframeworkPages!252fframeworkpage.com!252esap!252eportal!252epageToolbar/prteventname/HtmlbEvent/prtroot/com.sap.portal.navigation.portallauncher.default" onsubmit="return htmlbCheckSubmit('htmlb_4164_0');"><style type="text/css">    #BusyDiv{position: absolute;height: 99%;width: 99%;margin: 0px;padding: 0px;border-width: 0px;background-image: url(/htmlb/mimes/common/1x1.gif);background-repeat: repeat;overflow: hidden;cursor: wait;text-align: center;z-index: 999;}#BusyDiv div{width: 100%;height: 100%;background-image: url(/htmlb/mimes/common/loading/loading_ani.gif);background-position: center;background-repeat: no-repeat;margin-left: auto;padding: 0px;border-width: 0px;font-weight: bold;}</style><input type="hidden" name="htmlbevt_ty"><input type="hidden" name="htmlbdoc_id" value="htmlb_4164"><input type="hidden" name="htmlbevt_frm" value="htmlb_4164_0"><input type="hidden" name="htmlbevt_oid"><input type="hidden" name="htmlbevt_id" id="htmlbevt_id"><input type="hidden" name="htmlbevt_cnt"><input type="hidden" name="htmlbevt_par1"><input type="hidden" name="htmlbevt_par2"><input type="hidden" name="htmlbevt_par3"><input type="hidden" name="htmlbevt_par4"><input type="hidden" name="htmlbevt_par5"><input type="hidden" name="htmlbevt_par6"><input type="hidden" name="htmlbevt_par7"><input type="hidden" name="htmlbevt_par8"><input type="hidden" name="htmlbevt_par9"><input type="hidden" name="xsrfid" value="GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk"><input type="hidden" name="htmlbScrollX"><input type="hidden" name="htmlbScrollY"><input type="hidden" name="htmlbValueHelpFieldId" id="htmlbValueHelpFieldId" value=""><input type="hidden" id="readyState" value="false"><input type="submit" name="htmlb_submit" style="display:none;"><input type="hidden" name="htmlbJavaScriptPath" value="/htmlb/jslib/"><table id="pageTitleBar" tabindex="0" ti="0" onkeydown="nav_skip('pageTitleBar',event);" cellpadding="0" cellspacing="0" class="urGrpWhlWeb2 urScrl prtlFocus" style="border-top: white 0px solid;border-right: white 0px solid;border-left: white 1px solid;border-bottom: white 1px solid;width:100%;" title="Overview"><tbody><tr><td height="100%" valign="top" width="6px" style="border-right: white 1px solid;" class="urGrpBdyWeb2 urScrl"> &nbsp; </td><td height="100%" valign="top" class="urGrpBdyWeb2 urScrl"><table cellspacing="0" cellpadding="2" class="urFontStd" ct="GL" width="100%" border="0" style="margin-top:;margin-left:;margin-right:;margin-bottom:;height:;"><tbody><tr><td valign="middle"><span class="urBrcWhl" id="BreadCrumbDiv"><span class="urBrcDiv"></span><span class="urBrcAct" tabindex="0"><strong>Overview</strong></span></span></td><td align="right" valign="middle"><table cellspacing="0" cellpadding="0" class="urFontStd" ct="GL" border="0" style="margin-top:;margin-left:;margin-right:;margin-bottom:;height:;"><tbody><tr><td align="right" valign="middle"><span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">|</span></span></td><td valign="middle"></td><td valign="middle"><span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">&nbsp; &nbsp;</span></span></td><td valign="middle"><span id="HistoryListCover" tabindex="-1" ti="-1"><span id="htmlb_4164_0_1" ct="POTRG" usedclasses="urPopUpTrgIndHover urPopUpTrHover" title="History" tabindex="0" hascnt="false" class="urPopUpTrgWhl" onclick="sapUrMapi_PopupTrigger_openMenu('htmlb_4164_0_1','HoverMenu35735d6d',event)" onkeydown="sapUrMapi_PopupTrigger_openMenu('htmlb_4164_0_1','HoverMenu35735d6d',event)" oncontextmenu="sapUrMapi_PopupTrigger_openMenu('htmlb_4164_0_1','HoverMenu35735d6d',event)" onmouseover="sapUrMapi_PopupTrigger_hover('htmlb_4164_0_1', event);" onmouseout="sapUrMapi_PopupTrigger_hover('htmlb_4164_0_1', event);"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">History</span><button type="button" id="htmlb_4164_0_1-btn" class="urPopUpTrB urPopUpTrgInAct" tabindex="-1" onclick="sapUrMapi_PopupTrigger_openMenu('htmlb_4164_0_1','HoverMenu35735d6d',event)" oncontextmenu="sapUrMapi_PopupTrigger_openMenu('htmlb_4164_0_1','HoverMenu35735d6d',event)"></button></span><script defer="">sapUrMapi_PopupTrigger_RegisterCreate('htmlb_4164_0_1')</script></span></td><td valign="middle"><span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">&nbsp; &nbsp;</span></span></td><td align="center" valign="middle"><a class="urLnkDsbl" id="back" href="#" onclick="javascript:pageTitleBar.backForwardLink=true;" title=""><span class="urTxtStd" id=""><nobr>Back</nobr></span></a></td><td valign="middle"><span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">&nbsp; &nbsp;</span></span></td><td valign="middle"><a class="urLnkDsbl" id="forward" href="#" onclick="javascript:pageTitleBar.backForwardLink=true;" title=""><span class="urTxtStd" id=""><nobr>Forward</nobr></span></a></td><td align="right" valign="middle"><span class="urFontStd"><span ct="TV" class="urTxtStd" style="white-space:nowrap;" white-space:nowrap;="">&nbsp; &nbsp;</span></span></td><td valign="middle"><span id="OptionsCover"><img ondrag="return false" align="absmiddle" border="0" id="Image7976e12" ct="IMG" title="Options" tabindex="0" ti="0" onkeydown="sapUrMapi_Image_menuActivate('Image7976e12',event);" onclick="htmlb_ShowPopupMenu('Image7976e12','HoverMenu3c6e89fc','null',event)" src="/com.sap.portal.theming.webdav.themeswebdavlistener/UR/baseLib/ZKIIT_TEST/img/tray/ico14_cntnr_options.gif"></span></td></tr></tbody></table></td></tr></tbody></table><span tabindex="0" ti="0" id="pageTitleBar-skipend" onkeydown="nav_skip('pageTitleBar',event);"></span></td></tr></tbody></table><script>
+pageTitleBar.Mode = 'default';pageTitleBar.breadId='BreadCrumbDiv';pageTitleBar.acc=false;pageTitleBar.showBack = true;pageTitleBar.HistoryMenuId="HoverMenu35735d6d";pageTitleBar.showHistory = true;pageTitleBar.OptionMenuId="HoverMenu3c6e89fc";pageTitleBar.OptionMenuSize=1;pageTitleBar.expandTitle="Open\x20in\x20New\x20Window";pageTitleBar.personalizeTitle="Personalize";pageTitleBar.helpTitle="Help";pageTitleBar.detailsTitle="Details";pageTitleBar.refreshTitle="Refresh";pageTitleBar.printTitle="Print";pageTitleBar.favoritesTitle="Add\x20to\x20Browser\x20Favorites";pageTitleBar.portalFavoritesTitle="Add\x20to\x20Portal\x20Favorites";pageTitleBar.collaborateTitle="Add\x20Page\x20to\x20Workspace";pageTitleBar.solmanTitle="Report\x20a\x20Problem";pageTitleBar.showFavorites = true;pageTitleBar.showPortalFavorites = true;pageTitleBar.xsrfid = "GyWAA6gOPfQNPdHcbibXTUyOpQNVioZdpTk";pageTitleBar.showSolman = true;</script><input type="hidden" name="htmlbfrm_htmlb_4164_0_0" value="1;history;1;0;0;1;@csh@.PopupTrigger;"><input type="hidden" id="htmlb_4164_0_complete" code="OK"><script defer="">var MessageBar4cb4595= new _htmlbMessageBar("htmlb_4164_0","MessageBar4cb4595","htmlb_4164");document.getElementById('readyState').value = "true";</script></form></td></tr></tbody></table><span usedclasses="urMnuRowDsblOn urMnuRowDsbl urMnuRow urMnuRowOn urMnuTxt urMnuDvdr urMnuScrDwn urMnuScrUp urMnuScrDwnDsbl urMnuScrUpDsbl urMnuChkRbgOn urMnuChkOn urMnuSubOn" id="HoverMenu3c6e89fc" style="position:absolute;left:25px;top:-5000px;display:block;overflow:hidden;width:1px;height:1px;"><div class="urMnu" onkeydown="me.sapUrMapi_PopupMenu_keyDown(window,'HoverMenu3c6e89fc',event);" onclick="me.ur_PopupMenu_click(window,'HoverMenu3c6e89fc',event);" oncontextmenu="me.ur_PopupMenu_click(window,'HoverMenu3c6e89fc',event);" onmousemove="me.htmlb_MnuToggle(window,'HoverMenu3c6e89fc',true,event)"><table border="0" cellpadding="0" cellspacing="0" id="HoverMenu3c6e89fc-r" visidx="0" viscnt="1000" ic="1" ct="POMN"><thead style="display:none;"><tr><td colspan="5" class="urMnuScrUp" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3c6e89fc','false',false,event)" onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3c6e89fc','false',true,event)" onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3c6e89fc','false',true,event)"><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></thead><tbody><tr class="urMnuRowOff" id="HoverMenu3c6e89fc_0" att="" st="" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;parent.EPCM.raiseEvent('urn:com.sapportals:navigation','RefreshWorkArea','');" olc="" t="Refresh"><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space: nowrap;">Refresh</span></td><td class="urMnuSub">&nbsp;</td></tr><tr class="urMnuRowOff" id="HoverMenu3c6e89fc_1" att="" st="" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;parent.EPCM.raiseEvent('urn:com.sapportals:navigation','DetailsWorkArea','');" olc="" t="Details"><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space: nowrap;">Details</span></td><td class="urMnuSub">&nbsp;</td></tr></tbody><tfoot style="display:none;"><tr><td colspan="5" class="urMnuScrDwn" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3c6e89fc','true',false,event)" onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3c6e89fc','true',true,event)" onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3c6e89fc','true',true,event)"><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></tfoot></table></div></span><span usedclasses="urMnuRowDsblOn urMnuRowDsbl urMnuRow urMnuRowOn urMnuTxt urMnuDvdr urMnuScrDwn urMnuScrUp urMnuScrDwnDsbl urMnuScrUpDsbl urMnuChkRbgOn urMnuChkOn urMnuSubOn" id="HoverMenu35735d6d" style="position:absolute;left:25px;top:-5000px;display:block;overflow:hidden;width:1px;height:1px;"><div class="urMnu" onkeydown="me.sapUrMapi_PopupMenu_keyDown(window,'HoverMenu35735d6d',event);" onclick="me.ur_PopupMenu_click(window,'HoverMenu35735d6d',event);" oncontextmenu="me.ur_PopupMenu_click(window,'HoverMenu35735d6d',event);" onmousemove="me.htmlb_MnuToggle(window,'HoverMenu35735d6d',true,event)"><table border="0" cellpadding="0" cellspacing="0" id="HoverMenu35735d6d-r" visidx="0" viscnt="1000" ic="1" ct="POMN"><thead style="display:none;"><tr><td colspan="5" class="urMnuScrUp" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu35735d6d','false',false,event)" onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu35735d6d','false',true,event)" onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu35735d6d','false',true,event)"><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></thead><tbody><tr class="urMnuRowOff" id="HoverMenu35735d6d_0" att="" st="" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;parent.pageTitleBar.GoToHistory(0)" olc="" t="Overview"><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space: nowrap;">Overview</span></td><td class="urMnuSub">&nbsp;</td></tr></tbody><tfoot style="display:none;"><tr><td colspan="5" class="urMnuScrDwn" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu35735d6d','true',false,event)" onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu35735d6d','true',true,event)" onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu35735d6d','true',true,event)"><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></tfoot></table></div></span></td></tr><tr><td><script type="text/javascript">document.write('<iframe  frameborder="0"  id="ivuFrm_page0ivu4" name="Desktop Inner Page    " title="Desktop Inner Page    " src="&#x2f;irj&#x2f;servlet&#x2f;prt&#x2f;portal&#x2f;prtroot&#x2f;pcd&#x21;3aportal_content&#x21;2fevery_user&#x21;2fgeneral&#x21;2fdefaultDesktop&#x21;2fframeworkPages&#x21;2fframeworkpage&#x21;2fcom.sap.portal.innerpage?windowId=' + EPCM.getUniqueWindowId() +'&catalogWindowID=' + EPCM.getUniqueWindowId() +'"  style="width:100%;"  fullPage="true"  ></iframe>');</script><iframe frameborder="0" id="ivuFrm_page0ivu4" name="Desktop Inner Page    " title="Desktop Inner Page    " src="/irj/servlet/prt/portal/prtroot/pcd!3aportal_content!2fevery_user!2fgeneral!2fdefaultDesktop!2fframeworkPages!2fframeworkpage!2fcom.sap.portal.innerpage?windowId=WID1784366751382&amp;catalogWindowID=WID1784366751382" style="width:100%;" fullpage="true" height="415" cd_frame_id_="4d785714364cfe63bfb9e689a93ce772"></iframe><span tp="END" ti="0" tabindex="0"></span></td></tr></tbody></table></td></tr><tr><td><span usedclasses="urMnuRowDsblOn urMnuRowDsbl urMnuRow urMnuRowOn urMnuTxt urMnuDvdr urMnuScrDwn urMnuScrUp urMnuScrDwnDsbl urMnuScrUpDsbl urMnuChkRbgOn urMnuChkOn urMnuSubOn" id="HoverMenu3a2429f9" style="position:absolute;left:25px;top:-5000px;display:block;overflow:hidden;width:1px;height:1px;"><xmp style="display:none;"><div class="urMnu" onkeydown="me.sapUrMapi_PopupMenu_keyDown(window,'HoverMenu3a2429f9',event);"  onclick="me.ur_PopupMenu_click(window,'HoverMenu3a2429f9',event);"  oncontextmenu="me.ur_PopupMenu_click(window,'HoverMenu3a2429f9',event);"  onmousemove="me.htmlb_MnuToggle(window,'HoverMenu3a2429f9',true,event)" ><table border="0" cellpadding="0" cellspacing="0" id="HoverMenu3a2429f9-r" visidx="0" viscnt="1000" ic="4" ct="POMN"><thead style="display:none;"><tr><td colspan="5" class="urMnuScrUp" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','false',false,event)"  onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','false',true,event)"  onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','false',true,event)" ><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr><tbody><tr id="HoverMenu3a2429f9_1" idx="0" td="ltr" att="" t="Open&#x20;in&#x20;New&#x20;Window" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuExpand('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Open&#x20;in&#x20;New&#x20;Window</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tr id="HoverMenu3a2429f9_2" idx="1" td="ltr" att="" t="Refresh" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuRefresh('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Refresh</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tr id="HoverMenu3a2429f9_3" idx="2" td="ltr" att="" t="Remove&#x20;from&#x20;Page" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuRemove('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Remove&#x20;from&#x20;Page</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tr id="HoverMenu3a2429f9_4" idx="3" td="ltr" att="" t="Details" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuAbout('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Details</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tfoot style="display:none;"><tr><td colspan="5" class="urMnuScrDwn" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','true',false,event)"  onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','true',true,event)"  onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','true',true,event)" ><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></table></div></xmp></span></td></tr></tbody></table><span usedclasses="urMnuRowDsblOn urMnuRowDsbl urMnuRow urMnuRowOn urMnuTxt urMnuDvdr urMnuScrDwn urMnuScrUp urMnuScrDwnDsbl urMnuScrUpDsbl urMnuChkRbgOn urMnuChkOn urMnuSubOn" id="HoverMenu3a2429f9" style="position:absolute;left:25px;top:-5000px;display:block;overflow:hidden;width:1px;height:1px;"><xmp style="display:none;"><div class="urMnu" onkeydown="me.sapUrMapi_PopupMenu_keyDown(window,'HoverMenu3a2429f9',event);"  onclick="me.ur_PopupMenu_click(window,'HoverMenu3a2429f9',event);"  oncontextmenu="me.ur_PopupMenu_click(window,'HoverMenu3a2429f9',event);"  onmousemove="me.htmlb_MnuToggle(window,'HoverMenu3a2429f9',true,event)" ><table border="0" cellpadding="0" cellspacing="0" id="HoverMenu3a2429f9-r" visidx="0" viscnt="1000" ic="4" ct="POMN"><thead style="display:none;"><tr><td colspan="5" class="urMnuScrUp" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','false',false,event)"  onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','false',true,event)"  onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','false',true,event)" ><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr><tbody><tr id="HoverMenu3a2429f9_1" idx="0" td="ltr" att="" t="Open&#x20;in&#x20;New&#x20;Window" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuExpand('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Open&#x20;in&#x20;New&#x20;Window</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tr id="HoverMenu3a2429f9_2" idx="1" td="ltr" att="" t="Refresh" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuRefresh('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Refresh</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tr id="HoverMenu3a2429f9_3" idx="2" td="ltr" att="" t="Remove&#x20;from&#x20;Page" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuRemove('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Remove&#x20;from&#x20;Page</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tr id="HoverMenu3a2429f9_4" idx="3" td="ltr" att="" t="Details" st="" class="urMnuRowOff" ocl="me.sapUrMapi_PopupMenu_hideAll();event.cancelBubble=true;me.pageSupport._ivuAbout('page0ivu1');" ><td>&nbsp;</td><td>&nbsp;</td><td class="urMnuTxt"><span style="white-space:nowrap;">Details</span></td><td class="urMnuTxt" nowrap style="text-align:right;"></td><td class="urMnuSub">&nbsp;</td></tr><tfoot style="display:none;"><tr><td colspan="5" class="urMnuScrDwn" isscroll="true" onmousedown="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','true',false,event)"  onmouseup="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','true',true,event)"  onmouseout="me.sapUrMapi_PopupMenu_timeScroll(window, 'HoverMenu3a2429f9','true',true,event)" ><img width="1px" src="/com.sap.portal.design.urdesigndata/themes/portal/ZKIIT_TEST/common/1x1.gif"></td></tr></table></div></xmp></span>
+	
+	<div style="width:100%;display:none;" id="technicalHiddenContainer">
+	        <table style="width:100%" cellspacing="0" cellpadding="0" class="prtlPageConR"><tbody><tr><td>
+<!-- EPCF: Component com.sap.portal.navigation.masthead.BrowserDocumentModeiView, ljdjdckliehenceigpiemljpheilnekn -->
+</td></tr></tbody></table>
+<script type="text/javascript">if(!self.containers){containers=[]}var technicalHiddenContainer = {numOfIViews:1};containers['technicalHiddenContainer'] = technicalHiddenContainer;</script>
+ 
+	</div>
+
+<script type="text/javascript">     pageSupport.adjustFullPageIViews();
+     if(self.EPCM){EPCM.subscribeEvent("urn:com.sapportals.portal:browser","resize",pageSupport.adjustFullPageIViews);
+     EPCM.subscribeEvent( "urn:com.sapportals.portal:browser", "load", pageSupport.adjustFullPageIViews); }
+</script>
+
+<script type="text/javascript">pageSupport.removeIviewAlertPath = "/irj/servlet/prt/portal/prtroot/com.sap.portal.pagebuilder.removeIViewConfirmMsg";</script>
+
+
+
+    <script>
+        // Set the Top Level Navigation iView size and position.
+        EPCM.raiseEvent("urn:com.sapportals:toplevelnavigation", "Onload", null);
+    </script>
+ 

@@ -1,0 +1,1275 @@
+{
+  "seq": 19,
+  "frame_path": [
+    4,
+    4
+  ],
+  "reason": "periodic",
+  "when": "14:56:48",
+  "controls": [
+    {
+      "disabled": "",
+      "id": "sapwd_main_window_root_",
+      "kind": "ct=PAGE",
+      "lsdata": "{\"1\":\"sap.client.SsrClient.form\",\"2\":\"AUTO\",\"3\":\"sapwd_main_window_root__HOTKEYS\",\"8\":\"NONE\",\"11\":false,\"16\":\"lsScope--s\",\"21\":\"SYNC\",\"26\":\"abnormalEnd\"}",
+      "tag": "DIV",
+      "text": "All\n1\nDepartment Elective booking window is not open\n\n\nSchool :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. "
+    },
+    {
+      "disabled": "",
+      "id": "WD0F_GL",
+      "kind": "ct=GL",
+      "lsdata": "{}",
+      "tag": "TABLE",
+      "text": "All\n1\nDepartment Elective booking window is not open\n\n\nSchool :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. "
+    },
+    {
+      "disabled": "",
+      "id": "WDC9",
+      "kind": "ct=GLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "All\n1\nDepartment Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WD0A",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": "All\n1\nDepartment Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WDC1",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": "All\n1\nDepartment Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WDC2",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\",\"10\":\"sapLsFPMMessageArea\"}",
+      "tag": "DIV",
+      "text": "All\n1\nDepartment Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WDC3",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WDC3\",\"2\":\"100%\",\"7\":\"LINE\"}",
+      "tag": "TABLE",
+      "text": "All\n1\nDepartment Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WDC5",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "All\n1\nDepartment Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WDC6",
+      "kind": "ct=MA",
+      "lsdata": "{\"0\":\"600px\",\"1\":true,\"2\":2,\"3\":\"Current Messages\",\"5\":false,\"7\":false,\"8\":true,\"13\":false}",
+      "tag": "DIV",
+      "text": "All\n1\nDepartment Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WDC7",
+      "kind": "ct=MSG",
+      "lsdata": "{\"0\":\"ERROR\",\"1\":\"Department Elective booking window is not open\",\"3\":false,\"6\":true}",
+      "tag": "DIV",
+      "text": "Department Elective booking window is not open"
+    },
+    {
+      "disabled": "",
+      "id": "WDCA",
+      "kind": "ct=GLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD10",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "DIV",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD11",
+      "kind": "ct=FL",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD13",
+      "kind": "ct=PHM",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD14",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD15",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD19",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "TABLE",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD1A",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WD1A\",\"7\":\"LINE\"}",
+      "tag": "TABLE",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD1C",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD1D",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "TABLE",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD1E",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WD1E\",\"7\":\"LINE\"}",
+      "tag": "TABLE",
+      "text": "School :\n\tSCSE\t\n\t\nRoll No. :\n\t24051871\n\nStudent Name :\n\tPRATYUSH \u00a0SHARMA\t\n\t\nReg. No. :\n\t244270111602\n\nProgram of Study :\n\tB.Tech.(Computer S"
+    },
+    {
+      "disabled": "",
+      "id": "WD20",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "School :"
+    },
+    {
+      "disabled": "",
+      "id": "WD21",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD23\",\"3\":\"School :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "School :"
+    },
+    {
+      "disabled": "",
+      "id": "WD22",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "SCSE"
+    },
+    {
+      "disabled": "",
+      "id": "WD23",
+      "kind": "ct=TV",
+      "lsdata": "{\"0\":\"SCSE\",\"2\":false,\"5\":\"EMPHASIZED\",\"20\":\"WD21\"}",
+      "tag": "SPAN",
+      "text": "SCSE"
+    },
+    {
+      "disabled": "",
+      "id": "WD24",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD25",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "TABLE",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD26",
+      "kind": "ct=FL",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD27",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Roll No. :"
+    },
+    {
+      "disabled": "",
+      "id": "WD28",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD2A\",\"3\":\"Roll No. :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Roll No. :"
+    },
+    {
+      "disabled": "",
+      "id": "WD29",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "24051871"
+    },
+    {
+      "disabled": "",
+      "id": "WD2A",
+      "kind": "ct=TV",
+      "lsdata": "{\"0\":\"24051871\",\"2\":false,\"5\":\"EMPHASIZED\",\"20\":\"WD28\"}",
+      "tag": "SPAN",
+      "text": "24051871"
+    },
+    {
+      "disabled": "",
+      "id": "WD2C",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Student Name :"
+    },
+    {
+      "disabled": "",
+      "id": "WD2D",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD2F\",\"3\":\"Student Name :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Student Name :"
+    },
+    {
+      "disabled": "",
+      "id": "WD2E",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "PRATYUSH \u00a0SHARMA"
+    },
+    {
+      "disabled": "",
+      "id": "WD2F",
+      "kind": "ct=TV",
+      "lsdata": "{\"0\":\"PRATYUSH  SHARMA\",\"2\":false,\"5\":\"EMPHASIZED\",\"20\":\"WD2D\"}",
+      "tag": "SPAN",
+      "text": "PRATYUSH \u00a0SHARMA"
+    },
+    {
+      "disabled": "",
+      "id": "WD30",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD31",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "TABLE",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD32",
+      "kind": "ct=FL",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD33",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Reg. No. :"
+    },
+    {
+      "disabled": "",
+      "id": "WD34",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD36\",\"3\":\"Reg. No. :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Reg. No. :"
+    },
+    {
+      "disabled": "",
+      "id": "WD35",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "244270111602"
+    },
+    {
+      "disabled": "",
+      "id": "WD36",
+      "kind": "ct=TV",
+      "lsdata": "{\"0\":\"244270111602\",\"2\":false,\"5\":\"EMPHASIZED\",\"20\":\"WD34\"}",
+      "tag": "SPAN",
+      "text": "244270111602"
+    },
+    {
+      "disabled": "",
+      "id": "WD38",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Program of Study :"
+    },
+    {
+      "disabled": "",
+      "id": "WD39",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD3B\",\"3\":\"Program of Study :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Program of Study :"
+    },
+    {
+      "disabled": "",
+      "id": "WD3A",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "B.Tech.(Computer Science andEngineering)"
+    },
+    {
+      "disabled": "",
+      "id": "WD3B",
+      "kind": "ct=TV",
+      "lsdata": "{\"0\":\"B.Tech.(Computer Science andEngineering)\",\"2\":false,\"5\":\"EMPHASIZED\",\"20\":\"WD39\"}",
+      "tag": "SPAN",
+      "text": "B.Tech.(Computer Science andEngineering)"
+    },
+    {
+      "disabled": "",
+      "id": "WD3D",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Semester (currently pursuing) :"
+    },
+    {
+      "disabled": "",
+      "id": "WD3E",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD40\",\"3\":\"Semester (currently pursuing) :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Semester (currently pursuing) :"
+    },
+    {
+      "disabled": "",
+      "id": "WD3F",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "5th Stage"
+    },
+    {
+      "disabled": "",
+      "id": "WD40",
+      "kind": "ct=TV",
+      "lsdata": "{\"0\":\"5th Stage\",\"2\":false,\"5\":\"EMPHASIZED\",\"20\":\"WD3E\"}",
+      "tag": "SPAN",
+      "text": "5th Stage"
+    },
+    {
+      "disabled": "",
+      "id": "WD41",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD42",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD43",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WD43\",\"2\":\"100%\",\"7\":\"LINE\"}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD46",
+      "kind": "ct=IMG",
+      "lsdata": "{\"1\":\"125px\",\"2\":\"100px\",\"3\":\"https://wdprd.kiituniversity.net:44320/sapcs?get&pVersion=0047&contRep=Z1&docId=4201AC1C14031EDFAAFCFF3CFFAC940E&compId=24051871.jpg\",\"19\":\"TOP\"}",
+      "tag": "IMG",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD48",
+      "kind": "ct=INV",
+      "lsdata": "{\"2\":\"20px\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD4A",
+      "kind": "ct=G",
+      "lsdata": "{\"1\":\"Elective Selection for\",\"4\":true,\"10\":1}",
+      "tag": "TABLE",
+      "text": "Elective Selection for\n\nYear :\n\t0000\t\nSession :\n\t\t\nSemester :"
+    },
+    {
+      "disabled": "",
+      "id": "WD4B",
+      "kind": "ct=CP",
+      "lsdata": "{\"1\":\"Elective Selection for\",\"6\":false}",
+      "tag": "SPAN",
+      "text": "Elective Selection for"
+    },
+    {
+      "disabled": "",
+      "id": "WD4C",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WD4C\",\"2\":\"100%\",\"7\":\"LINE\"}",
+      "tag": "TABLE",
+      "text": "Year :\n\t0000\t\nSession :\n\t\t\nSemester :"
+    },
+    {
+      "disabled": "",
+      "id": "WD4E",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Year :"
+    },
+    {
+      "disabled": "",
+      "id": "WD4F",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD51\",\"3\":\"Year :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Year :"
+    },
+    {
+      "disabled": "",
+      "id": "WD50",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "0000"
+    },
+    {
+      "disabled": "",
+      "id": "WD51",
+      "kind": "ct=TV",
+      "lsdata": "{\"0\":\"0000\",\"2\":false,\"20\":\"WD4F\"}",
+      "tag": "SPAN",
+      "text": "0000"
+    },
+    {
+      "disabled": "",
+      "id": "WD52",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Session :"
+    },
+    {
+      "disabled": "",
+      "id": "WD53",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD55\",\"3\":\"Session :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Session :"
+    },
+    {
+      "disabled": "",
+      "id": "WD54",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD55",
+      "kind": "ct=TV",
+      "lsdata": "{\"2\":false,\"20\":\"WD53\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD56",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Semester :"
+    },
+    {
+      "disabled": "",
+      "id": "WD57",
+      "kind": "ct=L",
+      "lsdata": "{\"1\":\"WD59\",\"3\":\"Semester :\",\"6\":\"LIGHT\",\"7\":\"100%\",\"13\":\"ENDOFLINE\",\"15\":true}",
+      "tag": "LABEL",
+      "text": "Semester :"
+    },
+    {
+      "disabled": "",
+      "id": "WD58",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD59",
+      "kind": "ct=TV",
+      "lsdata": "{\"2\":false,\"20\":\"WD57\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD5B",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD5C",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WD5C\",\"2\":\"100%\",\"7\":\"LINE\"}",
+      "tag": "TABLE",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD5E",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD5F",
+      "kind": "ct=TV",
+      "lsdata": "{\"2\":false,\"5\":\"HEADER4\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD61",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD62",
+      "kind": "ct=TV",
+      "lsdata": "{\"2\":false,\"5\":\"HEADER4\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD64",
+      "kind": "ct=G",
+      "lsdata": "{\"1\":\"Select Elective\",\"4\":true,\"10\":1}",
+      "tag": "TABLE",
+      "text": "Select Elective\n\n\nElective\n\n\n\u00a0\nColumn for row selection\n\t\nSubject Code\n\t\nElective Group\n\t\nSubject Description\n\t\nAvailable Seat\n\n\n\u00a0\nRow selec"
+    },
+    {
+      "disabled": "",
+      "id": "WD65",
+      "kind": "ct=CP",
+      "lsdata": "{\"1\":\"Select Elective\",\"6\":false}",
+      "tag": "SPAN",
+      "text": "Select Elective"
+    },
+    {
+      "disabled": "",
+      "id": "WD66",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WD66\",\"2\":\"100%\",\"7\":\"LINE\"}",
+      "tag": "TABLE",
+      "text": "Elective\n\n\n\u00a0\nColumn for row selection\n\t\nSubject Code\n\t\nElective Group\n\t\nSubject Description\n\t\nAvailable Seat\n\n\n\u00a0\nRow selection disabled.\n\t\u00a0\t"
+    },
+    {
+      "disabled": "",
+      "id": "WD68",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Elective\n\n\n\u00a0\nColumn for row selection\n\t\nSubject Code\n\t\nElective Group\n\t\nSubject Description\n\t\nAvailable Seat\n\n\n\u00a0\nRow selection disabled.\n\t\u00a0\t"
+    },
+    {
+      "disabled": "",
+      "id": "WD69",
+      "kind": "ct=ST",
+      "lsdata": "{\"0\":\"Elective\",\"2\":0,\"3\":4,\"4\":1,\"5\":10,\"6\":4,\"7\":4,\"8\":1,\"12\":\"E\",\"18\":\"SINGLE\",\"19\":\"SERVER_WEB_SMART\",\"23\":false,\"28\":\"SPACEBAR\",\"31\":\"lsCondensed\",\"37\":2}",
+      "tag": "TABLE",
+      "text": "Elective\n\n\n\u00a0\nColumn for row selection\n\t\nSubject Code\n\t\nElective Group\n\t\nSubject Description\n\t\nAvailable Seat\n\n\n\u00a0\nRow selection disabled.\n\t\u00a0\t"
+    },
+    {
+      "disabled": "",
+      "id": "WD6A",
+      "kind": "ct=CP",
+      "lsdata": "{\"1\":\"Elective\",\"6\":false}",
+      "tag": "SPAN",
+      "text": "Elective"
+    },
+    {
+      "disabled": "",
+      "id": "WD71",
+      "kind": "ct=CP",
+      "lsdata": "{\"1\":\"Subject Code\",\"6\":false}",
+      "tag": "SPAN",
+      "text": "Subject Code"
+    },
+    {
+      "disabled": "",
+      "id": "WD73",
+      "kind": "ct=CP",
+      "lsdata": "{\"1\":\"Elective Group\",\"6\":false}",
+      "tag": "SPAN",
+      "text": "Elective Group"
+    },
+    {
+      "disabled": "",
+      "id": "WD75",
+      "kind": "ct=CP",
+      "lsdata": "{\"1\":\"Subject Description\",\"6\":false}",
+      "tag": "SPAN",
+      "text": "Subject Description"
+    },
+    {
+      "disabled": "",
+      "id": "WD77",
+      "kind": "ct=CP",
+      "lsdata": "{\"1\":\"Available Seat\",\"6\":false}",
+      "tag": "SPAN",
+      "text": "Available Seat"
+    },
+    {
+      "disabled": "",
+      "id": "WD69-scrollV",
+      "kind": "ct=SCB",
+      "lsdata": "{\"0\":1,\"1\":-9,\"2\":1,\"6\":\"WD69\",\"7\":true,\"8\":\"ROW\",\"10\":0}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDBA",
+      "kind": "ct=MLC",
+      "lsdata": "{}",
+      "tag": "TD",
+      "text": "Submit\nPositive Action"
+    },
+    {
+      "disabled": "",
+      "id": "WDBB",
+      "kind": "ct=SC",
+      "lsdata": "{\"0\":\"NONE\"}",
+      "tag": "TABLE",
+      "text": "Submit\nPositive Action"
+    },
+    {
+      "disabled": "",
+      "id": "WDBC",
+      "kind": "ct=ML",
+      "lsdata": "{\"0\":\"WDBC\",\"2\":\"100%\",\"3\":\"50px\",\"7\":\"LINE\"}",
+      "tag": "DIV",
+      "text": "Submit\nPositive Action"
+    },
+    {
+      "disabled": "",
+      "id": "WDBF",
+      "kind": "ct=B",
+      "lsdata": "{\"0\":\"Submit\",\"2\":\"ACCEPT\",\"4\":\"Successful\",\"9\":true,\"11\":\"https://wdprd.kiituniversity.net:8001/sap/public/bc/ur/nw5/themes/~cache-20251022045620/UR/c2/sap_fiori_3/svg/libs/SAPWeb-icons.svg#SuccessMessage&metric=m\",\"17\"",
+      "tag": "DIV",
+      "text": "Submit\nPositive Action"
+    },
+    {
+      "disabled": "",
+      "id": "_pageContentAsso_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_main_window_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "ALL_POPUPS",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL1_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL1_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL2_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL2_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL3_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL3_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL4_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL4_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL5_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL5_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL6_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL6_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL7_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL7_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL8_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL8_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL9_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL9_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL10_POP_CONT",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDWL10_hiddenArea_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_pageContentViewAssoc_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WDCB",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD17.ASSOC",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_main_window_root__HOTKEYS",
+      "kind": "ct=HKC",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "ct=HK",
+      "lsdata": "{\"0\":\"CTRL_F1\",\"1\":\"sapwd_main_window_root_\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_pageContentFormAssoc_",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_popup_url_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"ZWDA_HRIQ_ELECTIVE_1ST_YR?sap-language=EN&sap-accessibility=&sap-accessibility-std=&sap-cssurl=https%3a%2f%2fkiitportal.kiituniversity.net%3a443%2fcom.sap.portal.design.urdesigndata%2fthemes%2fportal%2fZKIIT_TEST%2",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_main_window_id_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"sapwd_main_window\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_environment_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"2\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "_external_session_",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"X\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sap.client.SsrClient.form",
+      "kind": "ct=FOR",
+      "lsdata": "{\"1\":\"DELTA\"}",
+      "tag": "FORM",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sap-charset",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"utf-8\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sap-wd-secure-id",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"88404D339BEAEAF25104FB04A0303152\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "fesrAppName",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"ZWDA_HRIQ_ELECTIVE_1ST_YR\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "fesrUseBeacon",
+      "kind": "ct=I",
+      "lsdata": "{\"0\":\"true\"}",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_page_client_inspector",
+      "kind": "ct=CO",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD01",
+      "kind": "ct=CI",
+      "lsdata": "{\"0\":\"WHEN_CHANGED\",\"1\":\"1030\",\"2\":\"403\",\"3\":\"1280\",\"4\":\"800\",\"5\":\"landscape\",\"6\":\"sap_fiori_3\",\"7\":\"sap_fiori_3\",\"9\":\"33px\",\"10\":\"32px\",\"23\":\"354px\",\"24\":\"824px\",\"25\":\"Fiori_3,LightColorScheme\",\"34\":\"COMBI\",\"35\":\"FALSE\"",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD02",
+      "kind": "ct=CI",
+      "lsdata": "{\"0\":\"WHEN_CHANGED\",\"1\":\"1030\",\"2\":\"403\",\"3\":\"1280\",\"4\":\"800\",\"5\":\"landscape\",\"8\":\"lsCondensed\",\"9\":\"25px\",\"34\":\"COMBI\",\"35\":\"TRUE\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "WD03",
+      "kind": "ct=CI",
+      "lsdata": "{\"0\":\"WHEN_CHANGED\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "ur-loading",
+      "kind": "ct=LA",
+      "lsdata": "{}",
+      "tag": "DIV",
+      "text": "Cancel"
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_loading_footer",
+      "kind": "ct=T",
+      "lsdata": "{\"0\":\"sapwd_loading_footer\"}",
+      "tag": "DIV",
+      "text": "Cancel"
+    },
+    {
+      "disabled": "",
+      "id": "sapwd_loading_footer_btn_cancel",
+      "kind": "ct=B",
+      "lsdata": "{\"0\":\"Cancel\"}",
+      "tag": "DIV",
+      "text": "Cancel"
+    },
+    {
+      "disabled": "",
+      "id": "IHUB",
+      "kind": "ct=IHUB",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_EVENTING",
+      "kind": "ct=IHUBEVENTING",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_NAVIGATION",
+      "kind": "ct=IHUBNAVIGATION",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUBPOM",
+      "kind": "ct=IHUBPOSTMESSAGE",
+      "lsdata": "{\"0\":\"POMS\",\"3\":\"\",\"4\":\"POMST\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "PMSD",
+      "kind": "ct=PMSDIRTY",
+      "lsdata": "{\"0\":\"\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "PMSTC",
+      "kind": "ct=PMSTHEMECHANGE",
+      "lsdata": "",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "PMS_WA",
+      "kind": "ct=PMSWEBASSIST",
+      "lsdata": "{\"0\":\"WDA\"}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "POMST",
+      "kind": "ct=PMST",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "POMS",
+      "kind": "ct=PMSS",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_WORKPROTECT",
+      "kind": "ct=IHUBWORKPROTECT",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "IHUB_WEBSOCKETPCP",
+      "kind": "ct=IHUBWEBSOCKET",
+      "lsdata": "{}",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "UCF_System",
+      "kind": "ct=SY",
+      "lsdata": "{\"2\":1,\"6\":\"/sap/public/bc/ur/nw7\",\"7\":false,\"9\":true,\"11\":\"73E505D08E91\",\"12\":\"WEBKIT\",\"13\":537.36,\"14\":\"ZKIIT_TEST\",\"15\":\"standards\",\"16\":\"https://kiitportal.kiituniversity.net:443/com.sap.portal.theming.webdav.themesw",
+      "tag": "SPAN",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "sapur-aria",
+      "kind": "ct=AS",
+      "lsdata": "",
+      "tag": "DIV",
+      "text": "Error: Department Elective booking window is not open\nEmphasizedPrevious ActionNext ActionPositive ActionNegative ActionTo open the menu, pr"
+    },
+    {
+      "disabled": "",
+      "id": "_popup_url_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "ZWDA_HRIQ_ELECTIVE_1ST_YR?sap-language=EN&sap-accessibility=&sap-accessibility-std=&sap-cssurl=https%3a%2f%2fkiitportal.kiituniversity.net%3"
+    },
+    {
+      "disabled": "",
+      "id": "_main_window_id_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "sapwd_main_window"
+    },
+    {
+      "disabled": "",
+      "id": "_environment_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "2"
+    },
+    {
+      "disabled": "",
+      "id": "_external_session_",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "X"
+    },
+    {
+      "disabled": "",
+      "id": "sap-charset",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "utf-8"
+    },
+    {
+      "disabled": "",
+      "id": "sap-wd-secure-id",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "88404D339BEAEAF25104FB04A0303152"
+    },
+    {
+      "disabled": "",
+      "id": "fesrAppName",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "ZWDA_HRIQ_ELECTIVE_1ST_YR"
+    },
+    {
+      "disabled": "",
+      "id": "fesrUseBeacon",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "true"
+    }
+  ]
+}

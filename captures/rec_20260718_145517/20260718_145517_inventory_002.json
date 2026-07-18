@@ -1,0 +1,48 @@
+{
+  "seq": 2,
+  "frame_path": [],
+  "reason": "click",
+  "when": "14:55:42",
+  "controls": [
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "on"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "1"
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:hidden",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "feUkNSJ4OzoPVnf1WWePlgFEpcYdr1NF+0JhO1giUbI="
+    },
+    {
+      "disabled": "",
+      "id": "logonuidfield",
+      "kind": "native:input:text",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": ""
+    },
+    {
+      "disabled": "",
+      "id": "",
+      "kind": "native:input:submit",
+      "lsdata": "",
+      "tag": "INPUT",
+      "text": "Log On"
+    }
+  ]
+}
